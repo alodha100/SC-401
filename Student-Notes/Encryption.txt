@@ -1,0 +1,14 @@
+DLP decides when to protect; Azure Rights Management does the protecting, with AES-256/128 for content and RSA-2048 for keys
+
+
+
+Documents: the Azure Rights Management service uses AES 256 and AES 128 to encrypt documents.
+Keys: all encryption keys used by the Azure Rights Management service are protected with a customer-specific root key that uses RSA 2048 bits.
+Signing: SHA-256 is used for certificate signing.
+
+========================= =================
+
+
+
+==========================
+
