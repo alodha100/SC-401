@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>SC-401 Purview Deep-Dive Mind Map</title>
+<meta name="claude:search" content="In-depth interactive mind map of Microsoft Purview for the SC-401 exam: information protection, DLP, retention, insider risk, communication compliance, audit and AI data security. Expandable nodes, search, exam tips, zoom and learner progress tracking.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+:root{--bg:#f6f7fb;--sf:#fff;--tx:#1b1f2a;--mu:#5d6578;--bd:#d9dde8;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#10131c;--sf:#1a1f2d;--tx:#e8ebf4;--mu:#9aa3b8;--bd:#2c3347}}
+:root[data-theme="dark"]{--bg:#10131c;--sf:#1a1f2d;--tx:#e8ebf4;--mu:#9aa3b8;--bd:#2c3347}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--tx);font:14px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+header{padding:14px 20px 6px;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+h1{font-size:19px;margin:0;flex:1 1 260px}
+h1 small{display:block;font-weight:400;color:var(--mu);font-size:12px}
+button,input{font:inherit;color:var(--tx);background:var(--sf);border:1px solid var(--bd);border-radius:8px;padding:6px 10px}
+button{cursor:pointer}button:hover,button.on{border-color:#0078d4;color:#0078d4}
+input[type=search]{min-width:170px}
+.bar{padding:0 20px 8px;display:flex;flex-wrap:wrap;gap:10px;align-items:center;font-size:12px;color:var(--mu)}
+.bar span{display:flex;align-items:center;gap:5px}.bar i{width:10px;height:10px;border-radius:50%}
+#pg{height:6px;width:140px;background:var(--bd);border-radius:9px;overflow:hidden}#pg div{height:100%;width:0;background:#107c10;transition:width .3s}
+#scroll{overflow:auto;padding:10px 20px 220px;min-height:60vh}
+#map{width:max-content}
+.wrap{display:flex;align-items:center;width:max-content}
+.kids{position:relative;padding-left:28px;display:flex;flex-direction:column}
+.kids::before{content:"";position:absolute;left:0;top:50%;width:28px;border-top:2px solid var(--c)}
+.kid{position:relative;padding:3px 0 3px 20px}
+.kid::before{content:"";position:absolute;left:0;top:50%;width:20px;border-top:2px solid var(--c)}
+.kid::after{content:"";position:absolute;left:0;top:0;bottom:0;border-left:2px solid var(--c)}
+.kid:first-child::after{top:50%}.kid:last-child::after{bottom:50%}.kid:only-child::after{display:none}
+.n{background:var(--sf);border:1px solid var(--bd);border-left:5px solid var(--c);border-radius:9px;padding:5px 9px;cursor:pointer;max-width:270px;display:flex;gap:6px;align-items:center;transition:transform .15s,box-shadow .15s}
+.n:hover{transform:translateX(2px);box-shadow:0 2px 10px rgba(0,0,0,.18)}
+.n.sel{box-shadow:0 0 0 2px var(--c)}
+.n.hit{background:color-mix(in srgb,var(--c) 25%,var(--sf))}
+.n.done{opacity:.6}.n.done b::after{content:" ✓";color:#107c10}
+body.tips .n.tip{box-shadow:0 0 0 2px #f5a300}
+.t{color:var(--c);font-size:11px;min-width:12px}
+.n.leaf .t{visibility:hidden;min-width:0;width:0}
+.bd{font-size:11px;background:var(--c);color:#fff;border-radius:99px;padding:1px 7px;white-space:nowrap}
+.bd.c{opacity:.55}
+.root>.n{background:linear-gradient(135deg,#0078d4,#6a3dd8);color:#fff;border:0;font-size:16px;padding:12px 16px;max-width:190px}
+.d1>.n{font-size:15px;padding:9px 12px;font-weight:700}
+.d2>.n{font-weight:600}
+#panel{position:fixed;left:0;right:0;bottom:0;background:var(--sf);border-top:3px solid var(--c,#0078d4);padding:10px 20px calc(10px + env(safe-area-inset-bottom,0px));min-height:92px;max-height:32vh;overflow:auto}
+#panel h2{margin:0 0 3px;font-size:15px}#panel p{margin:2px 0;color:var(--mu)}#panel .tp{color:var(--tx);margin-top:5px}
+#panel .path{font-size:11px;color:var(--mu)}
+</style></head><body>
+<header>
+<h1>Microsoft Purview · SC-401 Deep-Dive<small>Administering Information Security in Microsoft 365. Click nodes to expand and read.</small></h1>
+<input id="q" type="search" placeholder="Search…">
+<button id="ex">Expand all</button><button id="co">Collapse all</button>
+<button id="ac" title="Opening a node closes its siblings">Accordion</button>
+<button id="tp">🎯 Exam tips</button><button id="zm">A−</button><button id="zp">A+</button><button id="th">Theme</button>
+</header>
+<div class="bar"><span id="lg"></span><span>Learned: <b id="pt">0</b><div id="pg"><div></div></div></span></div>
+<div id="scroll"><div id="map"></div></div>
+<div id="panel"><h2>Welcome 👋</h2><p>Click a domain to open it. Percentages are approximate SC-401 weightings; confirm against the current Microsoft Learn skills outline. Gold outlines (🎯 Exam tips) mark favourite exam traps. Mark topics as learned to track progress.</p></div>
+<script>
+/* Format: dashes = depth. title|description|tip. Domains: title|description|weight */
+const SRC=`
+-Foundations and Admin|Cross-cutting knowledge every Purview admin needs.|Cross-cutting
+--Purview portal|purview.microsoft.com is the unified portal; the classic compliance portal is retired. Solutions: Information Protection, DLP, Data Lifecycle Mgmt, Insider Risk, Communication Compliance, Audit, DSPM.
+--Roles and permissions|Role-based access: assign least privilege through role groups.|Know which role group can do what: wrong-role scenarios are common.
+---Information Protection roles|Admin, Analyst, Investigator, Reader role groups.
+---Compliance Administrator|Broad rights across Purview solutions.
+---Insider Risk roles|Insider Risk Management, Admins, Analysts, Investigators, Auditors, Approvers.
+---Content Explorer roles|Content Explorer List Viewer sees item lists; Content Viewer sees the actual content.|Both are needed and not given by default.
+---Audit roles|Audit Logs and View-Only Audit Logs.
+--Licensing|M365 E3 versus E5 and the Purview Suite add-on determine features such as Premium Audit, endpoint DLP and IRM.
+--Admin tooling|Connect-IPPSSession for Security and Compliance PowerShell; Microsoft Graph and Management Activity API for scale.
+--Data security lifecycle|Know your data, protect your data, prevent data loss, govern your data.
+-Information Protection|Discover, classify and protect sensitive data wherever it lives.|30–35%
+--Sensitive info types|Pattern-based definitions of sensitive data such as card or national ID numbers.
+---Built-in SITs|300+ ready-made types with confidence levels of low 65, medium 75 and high 85.
+---Custom SITs|Primary element (regex, keyword list, dictionary or function) plus supporting elements within a proximity window.|Tune confidence and instance count to reduce false positives.
+----Regex and validators|Use checksum functions or validators to avoid random matches.
+----Keyword dictionaries|Large term lists managed in the portal or via PowerShell.
+----Rule package XML|Advanced option via New-DlpSensitiveInformationTypeRulePackage.
+---Exact Data Match (EDM)|Matches against a salted hash of real values, giving very low false positives.|Steps: schema, hash and upload with EDM Upload Agent, then SIT rule package.
+----Schema|XML defining columns and which are searchable.
+----Upload agent|Hashes data locally so raw values never leave your environment.
+----Refresh|Data store can be refreshed regularly as the source changes.
+---Document fingerprinting|Turns a template or form into a fingerprint to detect similar documents (New-DlpFingerprint).
+--Trainable classifiers|Machine-learning classification for content that patterns cannot describe.
+---Pre-trained|Microsoft-built, such as source code, resumes, harassment and finance.
+---Custom|Seed with at least 50 positive samples (up to 500), then test, publish and retrain.|Seed content must be in SharePoint Online.
+---Where used|Auto-labeling, DLP, retention label auto-apply and Communication Compliance.
+--Sensitivity labels|Classification that travels with the file or container, optionally with encryption and markings.
+---Label settings|Name, tooltip, scope and priority.
+----Scopes|Items (files, emails, meetings), Groups and sites, plus Fabric/Power BI and schematized data assets.
+----Priority and sublabels|Higher number means higher sensitivity; priority drives auto-labeling conflicts.
+---Encryption and access|Uses Azure Rights Management; assign permissions now, or let users assign.
+----Assign permissions|Choose users, groups and usage rights such as View, Edit, Extract.|Copilot needs both VIEW and EXTRACT usage rights to return protected content.
+----User-defined|Do Not Forward in Outlook; prompts for permissions in Word, Excel and PowerPoint.
+----Offline access and expiry|Limit how long protected content can be opened without checking in.
+----Key options|Microsoft-managed key, BYOK, Double Key Encryption (DKE) and Customer Key for data at rest.
+---Content marking|Headers, footers and watermarks, with variables like label name.
+---Auto-labeling|Two models.|Client-side prompts or applies in Office apps; service-side policies run on data at rest or in transit.
+----Client-side|Conditions inside the label; Recommend or Automatic.
+----Service-side|Policies for SharePoint, OneDrive and Exchange; always run in simulation first.
+---Container labels|Protect Teams, Microsoft 365 Groups and SharePoint sites.
+----Settings|Privacy, external user access, external sharing, unmanaged device access, default sharing link.
+----Enablement|Turn on label support for groups in Entra and sync; unmanaged device access uses Conditional Access.
+---Label policies|Publish labels to users and groups.
+----Default and mandatory|Default label, mandatory labeling, downgrade justification, help link.
+---Teams meeting labels|Protect meeting options and chat content.
+--Email protection|Encrypt and restrict email.
+---Purview Message Encryption|Encrypt-Only and Do Not Forward options; branding templates; external recipients use one-time passcode or Microsoft account.
+---Advanced Message Encryption|E5: revoke messages, expiry, multiple templates.
+---Mail flow rules|Apply encryption automatically using conditions.
+--On-premises and hybrid|Extend protection beyond the cloud.
+---Information Protection scanner|Windows Server service that discovers and labels file shares and SharePoint Server.
+----Content scan jobs|Define repositories, enforce or discover mode.
+----Network scan jobs|Find file shares in your network.
+---Labeling client versus built-in|Modern Office apps include built-in labeling; the unified client is for legacy and non-Office files.
+--Discover and monitor|Understand what you have.
+---Content explorer|Shows items with a label or SIT, including content (role needed).
+---Activity explorer|Timeline of label changes, DLP matches and downgrades.
+---Data classification overview|Counts of SITs, labels and classifiers across locations.
+---DSPM|Data Security Posture Management: posture insights and one-click recommended policies.
+-DLP and Retention|Stop data leaving unintentionally; keep or delete data to meet policy.|30–35%
+--Data Loss Prevention|Policies built from locations, conditions, exceptions and actions.
+---Policy anatomy|Choose location, then rule conditions and exceptions, actions, user notifications, incident reports.
+----Policy modes|Run in simulation with or without policy tips, keep it on, or turn it off.|Simulate before enforcing; know the modes.
+----Conditions|Content contains SIT, label or trainable classifier; shared outside org; sender, recipient domain.
+----Actions|Block everyone, block only people outside the org, audit only, require override with justification.
+----Priority|Rules are evaluated in order; higher priority can stop processing.
+---Locations|Where the policy applies.
+----Exchange email|Inbound and outbound mail.
+----SharePoint and OneDrive|Sites and accounts, including external sharing.
+----Teams chat and channels|Block messages containing sensitive data.
+----Devices|Endpoint DLP on Windows and macOS.
+----Fabric and Power BI|Protect semantic models and datasets.
+----On-premises repositories|File shares via the scanner.
+----Cloud apps|Defender for Cloud Apps instances.
+----Microsoft 365 Copilot|Block prompts or files with sensitive info or labels.
+---Endpoint DLP|Monitor and restrict activity on onboarded devices.|Devices must be onboarded via Intune, Defender or script.
+----Onboarding|Windows 10 and 11, macOS; Defender for Endpoint or Intune.
+----Monitored activities|Copy to USB, network share, cloud service, clipboard, print, Bluetooth, RDP and file access.
+----Settings|Restricted apps, unallowed browsers, service domains, file-path exclusions, printer, USB and network-share groups.
+----Browser support|Edge is native; Chrome and Firefox need the Purview extension.
+----Just-in-time protection|Evaluates and blocks sensitive files in real time.
+---Alerts and notifications|Policy tips, email notifications, override with justification, incident reports.
+----Alerting|Severity and aggregation settings; alerts show in Purview and Defender XDR.
+---Adaptive Protection|Insider Risk risk level used as a DLP condition, so elevated-risk users get stricter policies.
+--Retention|Data lifecycle management: retain, delete, or retain then delete.
+---Retention policies|Broad, location-based.|Policy equals broad and location-based; label equals item-level.
+----Locations|Exchange, SharePoint, OneDrive, M365 Groups, Teams chats and channels, Viva Engage, Copilot interactions.
+----Scopes|Static scope versus adaptive scope (query on user, site or group attributes).
+----Settings|Retain only, delete only, or retain then delete; clock starts at creation or last modification.
+---Retention labels|Item-level rules, applied manually, auto-applied or as a default label.
+----Auto-apply|SITs, keywords or KQL, trainable classifiers, cloud attachments, managed properties.
+----Default labels|Set on a SharePoint library or folder.
+----Label settings|Retain, delete, mark as record or regulatory record, trigger event-based retention.
+---Principles of retention|When rules conflict: retention wins over deletion, the longest retention wins, explicit beats implicit, shortest deletion wins.|Frequently tested conflict rules.
+---Timing|Retention can take up to 7 days to apply to content.
+--Records management|Prove defensible disposition.
+---Records versus regulatory records|A record restricts edits; a regulatory record is immutable and cannot be removed or unlocked.
+---File plan|Descriptors and import/export for managing retention labels.
+---Event-based retention|Retention starts on a trigger, such as an employee leaving.
+---Disposition review|Reviewers approve before deletion; proof of disposition is kept.
+---Preservation Lock|Makes a policy irreversible: it cannot be shortened or removed (PowerShell).|Applies to policies and regulatory record labels.
+--Recovery|Get content back.
+---SharePoint and OneDrive|Recycle bin stages (93 days combined) and Restore point-in-time for libraries (30 days).
+---Exchange|Recoverable Items folder (14 days default, up to 30), Litigation Hold and inactive mailboxes.
+-Risks, Alerts and Activities|Detect, investigate and respond to risky behaviour.|15–20%
+--Insider Risk Management|Identifies data theft, leaks and policy violations by insiders.|Audit must be enabled first.
+---Policy templates|Data theft by departing users, data leaks, leaks by priority users, leaks by risky users, risky AI usage, security policy violations, risky browser usage.
+---Triggers|HR connector (resignation or termination), Entra account deletion, Defender alerts or DLP policy matches.
+---Indicators|Office, device, Teams, Exchange, cloud storage, browsing; sequences and cumulative exfiltration.
+---Settings|Privacy (pseudonymization), intelligent detections, policy timeframes, global exclusions.
+---Priority user groups|Higher scrutiny for executives and high-impact users.
+---Adaptive Protection|Assigns Elevated, Moderate or Minor risk levels and feeds DLP and Conditional Access.
+---Alerts and cases|Triage, dismiss or confirm into a case, review timeline, add notes, send notice, escalate.
+----Case actions|Escalate to eDiscovery Premium for investigation.
+----Forensic evidence|Capture screens and activity on devices for deeper review.
+--Communication Compliance|Detects policy violations in messages.
+---Policy templates|Inappropriate content, sensitive info, regulatory compliance, Copilot interactions.
+---Detection|Classifiers, keywords, SITs and optical character recognition for images.
+---Remediation|Resolve, tag, notify, escalate or remove Teams messages.
+---Roles|Admins, Analysts, Investigators and Viewers; reviewers are pseudonymized by default.
+--Audit|Records user and admin activity across Microsoft 365.
+---Standard versus Premium|Standard keeps 180 days; Premium keeps 1 year by default (E5), up to 10 years with an add-on.|Know what each tier retains.
+---High-value events|MailItemsAccessed, Send, SearchQueryInitiated.
+---Search and export|Audit search in Purview, Search-UnifiedAuditLog, Management Activity API.
+---Audit retention policies|Custom retention per workload, user or activity.
+--Investigate and respond|Alerts and cross-product correlation.
+---Alert policies|Default and custom activity alerts with severity and thresholds.
+---Defender XDR|Correlate DLP and IRM alerts with endpoint and identity incidents.
+---Explorers|Activity explorer and Content explorer to examine evidence.
+-Protect Data for AI|Prepare for Copilot and monitor AI usage.|10–15%
+--DSPM for AI|A single place for AI interaction insights and recommendations.
+---Overview and recommendations|One-click policies for DLP, IRM, Communication Compliance and retention.
+---Activity explorer for AI|Prompts, responses and sensitive data in AI interactions.
+---Data assessments|Oversharing assessment of SharePoint sites that Copilot can reach.
+---Reports|Trends of sensitive interactions over time.
+--Secure Microsoft 365 Copilot|Copilot respects the user's permissions and labels.|Copilot can only surface what the user can already access; fix permissions first.
+---Label inheritance|Responses inherit the highest sensitivity label of the source content.
+---Usage rights|Copilot needs VIEW and EXTRACT on protected content.
+---DLP for Copilot|Block processing of labeled files or prompts with SITs.
+--Fix oversharing|Reduce exposure before rollout.
+---Restricted Content Discovery|Hide chosen sites from Copilot and org-wide search.
+---Restricted Access Control|Limit a site to a specific security group.
+---Site access reviews|Owners review who has access (SharePoint Advanced Management).
+---Labels and auto-labeling|Protect sensitive files so Copilot honours restrictions.
+--Govern AI interactions|Audit, retain and review.
+---Audit|CopilotInteraction events are captured in the audit log.
+---Retention|Copilot interactions can be retained or deleted by policy.
+---Communication Compliance|Detect inappropriate prompts and responses.
+---Insider Risk|Risky AI usage policy template.
+--Third-party AI|Reduce data leakage to other AI sites.
+---Endpoint DLP and browser|Block or warn when pasting sensitive data into AI websites.
+---Network data security|Extend monitoring beyond managed browsers.
+`;
+const COL=["#6b7280","#0078d4","#d83b01","#107c10","#8a2be2"];
+let id=0;const D={t:"Microsoft Purview",d:"Unified data security, governance and compliance for Microsoft 365, endpoints and AI. SC-401 focuses on securing and governing data.",c:[],depth:0,id:0};
+const st=[D];
+SRC.trim().split("\n").forEach(l=>{const m=l.match(/^(-+)(.*)/);const dp=m[1].length;const f=m[2].split("|");
+ const n={t:f[0],d:f[1],depth:dp,id:++id,c:[]};if(dp==1){n.w=f[2];n.col=COL[D.c.length]}else n.tip=f[2];
+ st.length=dp;st[dp-1].c.push(n);st[dp]=n;n.p=st[dp-1]});
+const root=document.getElementById('map'),panel=document.getElementById('panel');
+let sel=null,acc=false,done={};
+try{done=JSON.parse(localStorage.getItem('sc401')||'{}')}catch(e){}
+function save(){try{localStorage.setItem('sc401',JSON.stringify(done))}catch(e){}}
+const total=id;
+function prog(){const k=Object.keys(done).length;pt.textContent=k+" / "+total;pg.firstChild.style.width=(k/total*100)+"%"}
+function setO(e,o){if(!e._k)return;e._k.hidden=!o;e.querySelector('.t').textContent=o?'▾':'▸'}
+function build(n,par,col){
+ const c=n.col||col,w=document.createElement('div');w.className='wrap d'+n.depth;if(!n.depth)w.classList.add('root');w.style.setProperty('--c',c);
+ const el=document.createElement('div');el.className='n'+(n.c.length?'':' leaf')+(n.tip?' tip':'')+(done[n.id]?' done':'');
+ el.innerHTML='<span class="t">▸</span><b>'+n.t+'</b>'+(n.w?'<span class="bd">'+n.w+'</span>':'')+(n.c.length&&n.depth>0?'<span class="bd c">'+n.c.length+'</span>':'');
+ w.appendChild(el);el._n=n;n.el=el;
+ if(n.c.length){const k=document.createElement('div');k.className='kids';k.style.setProperty('--c',c);k.hidden=n.depth>0;
+  n.c.forEach(x=>{const kd=document.createElement('div');kd.className='kid';kd.style.setProperty('--c',c);kd.appendChild(build(x,n,c));k.appendChild(kd)});
+  w.appendChild(k);el._k=k;if(!n.depth)setO(el,true)}
+ el.onclick=()=>{if(el._k){const o=el._k.hidden;if(o&&acc&&n.p)n.p.c.forEach(s=>{if(s!==n)collapse(s)});setO(el,o)}
+  if(sel)sel.classList.remove('sel');sel=el;el.classList.add('sel');panel.style.setProperty('--c',c);show(n)};
+ return w}
+function collapse(n){setO(n.el,false);n.c.forEach(collapse)}
+function path(n){const a=[];for(;n;n=n.p)a.unshift(n.t);return a.join(' › ')}
+function show(n){panel.innerHTML='<div class="path">'+path(n)+'</div><h2>'+n.t+(n.w?' · '+n.w+' of exam':'')+'</h2>'+(n.d?'<p>'+n.d+'</p>':'<p>Open to see sub-topics.</p>')+(n.tip?'<p class="tp">🎯 <b>Exam tip:</b> '+n.tip+'</p>':'')+(n.depth?'<p><button id="ml">'+(done[n.id]?'↩ Unmark learned':'✓ Mark as learned')+'</button></p>':'');
+ const b=document.getElementById('ml');if(b)b.onclick=()=>{if(done[n.id])delete done[n.id];else done[n.id]=1;n.el.classList.toggle('done',!!done[n.id]);save();prog();show(n)}}
+root.appendChild(build(D,null,'#0078d4'));prog();
+const all=()=>[...document.querySelectorAll('.n')];
+function setAll(o){all().forEach(e=>setO(e,o));if(!o)setO(D.el,true)}
+ex.onclick=()=>setAll(true);co.onclick=()=>setAll(false);
+ac.onclick=()=>{acc=!acc;ac.classList.toggle('on',acc)};
+tp.onclick=()=>{document.body.classList.toggle('tips');tp.classList.toggle('on')};
+let z=1;const zz=d=>{z=Math.min(1.5,Math.max(.6,z+d));root.style.zoom=z};zm.onclick=()=>zz(-.1);zp.onclick=()=>zz(.1);
+th.onclick=()=>{const r=document.documentElement;r.dataset.theme=getComputedStyle(r).getPropertyValue('--bg').trim()=='#10131c'?'light':'dark'};
+q.oninput=()=>{const v=q.value.trim().toLowerCase();all().forEach(e=>e.classList.remove('hit'));if(v.length<2)return;let first=null;
+ all().forEach(e=>{const n=e._n;if((n.t+' '+(n.d||'')+' '+(n.tip||'')).toLowerCase().includes(v)){e.classList.add('hit');first=first||e;for(let p=n.p;p;p=p.p)setO(p.el,true)}});
+ if(first)first.scrollIntoView({block:'center',inline:'center'})};
+lg.innerHTML=D.c.map(b=>'<span style="margin-right:8px"><i style="background:'+b.col+'"></i>'+b.t+' '+b.w+'</span>').join('');
+</script></body></html>

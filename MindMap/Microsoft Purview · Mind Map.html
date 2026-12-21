@@ -1,0 +1,1726 @@
+<!DOCTYPE html>
+<!-- saved from url=(0043)https://rudnei.com/mindmaps/purview_mindmap -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<!-- Google tag (gtag.js) -->
+<script async="" src="./Microsoft Purview · Mind Map_files/js"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-1LYMGS48QK');
+</script>
+
+
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Microsoft Purview · Mind Map</title>
+<link rel="preconnect" href="https://fonts.googleapis.com/">
+<link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin="">
+<link href="./Microsoft Purview · Mind Map_files/css2" rel="stylesheet">
+<style>
+  :root{
+    --bg0:#0a0710;
+    --bg1:#120b1f;
+    --bg2:#1a1230;
+    --ink:#f3eef9;
+    --ink-soft:#b3a8c9;
+    --ink-dim:#7a6f93;
+    --line:#241a3a;
+    --line-bright:#3a2e5e;
+    --accent:#c9a0ff;       /* purple — Purview's brand spirit */
+    --c-root:#ffffff;
+    --c-mip:#c084fc;        /* MIP — violet */
+    --c-dlp:#60a5fa;        /* DLP — azure */
+    --c-irm:#fb7185;        /* IRM — rose */
+    --c-dspm:#34d399;       /* DSPM / DSPM for AI — emerald */
+    --c-edisc:#fbbf24;      /* eDiscovery & Audit — amber */
+    --c-life:#22d3ee;       /* Data Lifecycle & Records — cyan */
+    --c-comm:#f472b6;       /* Communication Compliance — pink */
+    --c-ib:#a78bfa;         /* Information Barriers — light violet */
+    --c-map:#fb923c;        /* Data Map / Catalog — orange */
+    --c-priva:#facc15;      /* Priva — yellow */
+    --c-shared:#94a3b8;     /* Shared services — slate */
+    --shadow-soft: 0 12px 40px -8px rgba(120, 70, 200, .25);
+    --radius:14px;
+  }
+  *{box-sizing:border-box}
+  html,body{height:100%;margin:0;background:var(--bg0);color:var(--ink);font-family:'Inter Tight',ui-sans-serif,system-ui,sans-serif;overflow:hidden;letter-spacing:-0.005em}
+  body{
+    background:
+      radial-gradient(1200px 700px at 18% -10%, rgba(192,132,252,.10), transparent 60%),
+      radial-gradient(1000px 600px at 95% 10%, rgba(96,165,250,.06), transparent 60%),
+      radial-gradient(900px 500px at 50% 120%, rgba(251,113,133,.06), transparent 60%),
+      linear-gradient(180deg,#0a0710 0%, #0c0816 100%);
+  }
+  body::before{
+    content:"";position:fixed;inset:0;pointer-events:none;z-index:0;
+    background-image:
+      linear-gradient(rgba(255,255,255,.018) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(255,255,255,.018) 1px, transparent 1px);
+    background-size: 56px 56px;
+    mask-image: radial-gradient(ellipse 100% 80% at 50% 40%, #000 30%, transparent 80%);
+  }
+  /* Header */
+  header{
+    position:fixed;top:0;left:0;right:0;z-index:10;
+    display:flex;align-items:center;justify-content:space-between;
+    padding:14px 22px;
+    background:linear-gradient(180deg, rgba(10,7,16,.85), rgba(10,7,16,.55) 70%, transparent);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+  }
+  .brand{display:flex;align-items:center;gap:14px}
+  .brand-mark{
+    width:38px;height:38px;border-radius:11px;
+    background:
+      radial-gradient(circle at 30% 30%, #d8b4fe 0%, #a855f7 35%, #6b21a8 70%, #2e1065 100%);
+    box-shadow: 0 0 0 1px rgba(255,255,255,.08), inset 0 0 18px rgba(255,255,255,.10), 0 6px 22px rgba(168,85,247,.35);
+    position:relative;
+  }
+  .brand-mark::after{
+    content:"";position:absolute;inset:8px;border-radius:6px;
+    background:
+      conic-gradient(from 45deg, transparent 0deg, rgba(255,255,255,.4) 30deg, transparent 60deg, transparent 180deg, rgba(255,255,255,.2) 210deg, transparent 240deg);
+    mix-blend-mode: overlay;
+  }
+  .brand-title{font-family:'Fraunces',serif;font-weight:500;font-size:22px;letter-spacing:-0.02em}
+  .brand-title em{font-style:italic;font-weight:400;color:var(--c-mip)}
+  .brand-sub{font-size:11px;color:var(--ink-dim);letter-spacing:.14em;text-transform:uppercase;margin-top:1px;font-family:'JetBrains Mono',monospace}
+  .tools{display:flex;align-items:center;gap:8px}
+  .search-wrap{
+    position:relative;
+    width:300px;
+  }
+  .search{
+    width:100%;padding:9px 12px 9px 36px;border-radius:10px;
+    background:rgba(255,255,255,.04);
+    border:1px solid var(--line);
+    color:var(--ink);font-size:13px;font-family:inherit;
+    outline:none;transition:all .15s;
+  }
+  .search::placeholder{color:var(--ink-dim)}
+  .search:focus{border-color:var(--c-mip);background:rgba(192,132,252,.06);box-shadow:0 0 0 3px rgba(192,132,252,.10)}
+  .search-icon{position:absolute;left:11px;top:50%;transform:translateY(-50%);width:14px;height:14px;color:var(--ink-dim)}
+  .kbd{
+    position:absolute;right:9px;top:50%;transform:translateY(-50%);
+    font-family:'JetBrains Mono',monospace;font-size:10px;
+    color:var(--ink-dim);
+    border:1px solid var(--line);background:rgba(255,255,255,.03);
+    padding:2px 6px;border-radius:5px;
+  }
+  .btn{
+    background:rgba(255,255,255,.04);border:1px solid var(--line);
+    color:var(--ink-soft);padding:8px 12px;border-radius:9px;
+    cursor:pointer;font-size:12px;font-family:inherit;letter-spacing:0.01em;
+    transition:all .15s;display:inline-flex;align-items:center;gap:6px;
+  }
+  .btn:hover{background:rgba(192,132,252,.08);color:var(--ink);border-color:var(--line-bright)}
+  .btn svg{width:13px;height:13px}
+
+  /* Canvas */
+  #canvas{position:fixed;inset:0;cursor:grab;z-index:1}
+  #canvas.grabbing{cursor:grabbing}
+  svg.tree{width:100%;height:100%;display:block;user-select:none}
+  /* Nodes */
+  .node{cursor:pointer;transition:opacity .25s}
+  .node .pill{
+    transition:transform .18s cubic-bezier(.34,1.56,.64,1), filter .18s;
+    transform-origin: center;
+    transform-box: fill-box;
+  }
+  .node:hover .pill{transform:scale(1.05);filter:brightness(1.15)}
+  .node text{font-family:'Inter Tight',sans-serif;pointer-events:none;letter-spacing:-0.005em}
+  .node.dim{opacity:.18}
+  .node.match .pill{filter:drop-shadow(0 0 12px currentColor) brightness(1.2)}
+  .node.selected .pill{filter:drop-shadow(0 0 18px currentColor) brightness(1.25)}
+  .edge{stroke-linecap:round;fill:none;transition:opacity .25s;pointer-events:none}
+  .edge.dim{opacity:.10}
+
+  /* Detail panel */
+  #panel{
+    position:fixed;top:74px;right:14px;bottom:14px;width:420px;z-index:9;
+    background:linear-gradient(180deg, rgba(18,11,31,.96), rgba(12,8,22,.97));
+    border:1px solid var(--line-bright);
+    border-radius:18px;
+    box-shadow: var(--shadow-soft);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    transform:translateX(440px);
+    transition:transform .35s cubic-bezier(.16,1,.3,1);
+    overflow:hidden;
+    display:flex;flex-direction:column;
+  }
+  #panel.open{transform:translateX(0)}
+  .panel-head{
+    padding:18px 20px 14px;
+    border-bottom:1px solid var(--line);
+    background: linear-gradient(180deg, rgba(255,255,255,.02), transparent);
+  }
+  .panel-crumb{
+    font-size:10.5px;color:var(--ink-dim);
+    letter-spacing:.16em;text-transform:uppercase;font-family:'JetBrains Mono',monospace;
+    margin-bottom:8px;display:flex;align-items:center;gap:6px;flex-wrap:wrap;
+  }
+  .panel-crumb .sep{opacity:.5}
+  .panel-title{
+    font-family:'Fraunces',serif;font-weight:500;font-size:22px;line-height:1.2;letter-spacing:-0.02em;
+    margin:0 0 6px;
+  }
+  .panel-tagline{font-size:13px;color:var(--ink-soft);line-height:1.5}
+  .panel-body{padding:14px 20px 20px;overflow-y:auto;flex:1}
+  .panel-body::-webkit-scrollbar{width:8px}
+  .panel-body::-webkit-scrollbar-thumb{background:var(--line-bright);border-radius:4px}
+  .panel-section{margin-top:16px}
+  .panel-section h4{
+    font-family:'JetBrains Mono',monospace;font-size:10.5px;font-weight:600;
+    letter-spacing:.14em;text-transform:uppercase;color:var(--c-mip);
+    margin:0 0 9px;display:flex;align-items:center;gap:7px;
+  }
+  .panel-section h4::before{
+    content:"";width:5px;height:5px;border-radius:50%;background:currentColor;
+  }
+  .panel-section p{font-size:13.5px;line-height:1.55;color:var(--ink);margin:0 0 8px}
+  .panel-section ul{padding-left:0;margin:0;list-style:none}
+  .panel-section ul li{
+    font-size:13px;line-height:1.5;color:var(--ink);
+    padding:5px 0 5px 16px;position:relative;
+  }
+  .panel-section ul li::before{
+    content:"";position:absolute;left:0;top:11px;
+    width:6px;height:1px;background:var(--c-mip);
+  }
+  .tag{
+    display:inline-block;font-family:'JetBrains Mono',monospace;font-size:10.5px;
+    padding:3px 8px;border-radius:5px;
+    background:rgba(192,132,252,.10);color:var(--c-mip);
+    border:1px solid rgba(192,132,252,.20);
+    margin:2px 4px 2px 0;
+  }
+  .tag.lic{background:rgba(251,191,36,.10);color:var(--c-edisc);border-color:rgba(251,191,36,.25)}
+  .tag.gotcha{background:rgba(251,113,133,.10);color:var(--c-irm);border-color:rgba(251,113,133,.25)}
+  .close-x{
+    position:absolute;top:14px;right:14px;
+    width:28px;height:28px;border-radius:8px;
+    background:rgba(255,255,255,.04);border:1px solid var(--line);
+    color:var(--ink-soft);display:flex;align-items:center;justify-content:center;
+    cursor:pointer;transition:all .15s;
+  }
+  .close-x:hover{background:rgba(251,113,133,.08);color:var(--c-irm);border-color:rgba(251,113,133,.3)}
+
+  /* Legend */
+  #legend{
+    position:fixed;left:14px;bottom:14px;z-index:8;
+    background:linear-gradient(180deg, rgba(18,11,31,.92), rgba(12,8,22,.95));
+    border:1px solid var(--line);border-radius:14px;
+    padding:14px 16px;
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+    max-width:260px;
+  }
+  .legend-title{
+    font-family:'JetBrains Mono',monospace;font-size:10px;font-weight:600;
+    letter-spacing:.16em;text-transform:uppercase;color:var(--ink-dim);
+    margin-bottom:9px;
+  }
+  .legend-row{display:flex;align-items:center;gap:9px;padding:3px 0;font-size:12px;color:var(--ink-soft)}
+  .legend-dot{width:9px;height:9px;border-radius:3px;flex-shrink:0;box-shadow: 0 0 8px currentColor}
+
+  /* Floating controls */
+  #controls{position:fixed;right:14px;bottom:14px;z-index:8;display:flex;flex-direction:column;gap:6px}
+  .ctl{
+    width:36px;height:36px;border-radius:10px;
+    background:linear-gradient(180deg, rgba(18,11,31,.92), rgba(12,8,22,.95));
+    border:1px solid var(--line);color:var(--ink-soft);
+    display:flex;align-items:center;justify-content:center;cursor:pointer;
+    backdrop-filter: blur(10px);transition:all .15s;
+  }
+  .ctl:hover{color:var(--c-mip);border-color:var(--line-bright)}
+  .ctl svg{width:16px;height:16px}
+
+  /* Tooltip-ish hint */
+  .hint{
+    position:fixed;top:74px;left:14px;z-index:7;
+    font-size:11.5px;color:var(--ink-dim);font-family:'JetBrains Mono',monospace;
+    background:linear-gradient(180deg, rgba(18,11,31,.7), rgba(12,8,22,.7));
+    padding:7px 12px;border-radius:8px;border:1px solid var(--line);
+    backdrop-filter: blur(8px);
+    transition:opacity .35s;
+  }
+  .hint.fade{opacity:0;pointer-events:none}
+
+  @media (max-width: 900px){
+    #panel{width:calc(100vw - 28px);right:14px;left:14px}
+    .search-wrap{width:170px}
+    #legend{display:none}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="brand">
+    <div class="brand-mark"></div>
+    <div>
+      <div class="brand-title">Microsoft <em>Purview</em></div>
+      <div class="brand-sub">Data Security &amp; Compliance · Solution Map</div>
+    </div>
+  </div>
+  <div class="tools" data-protonpass-form="">
+    <div class="search-wrap">
+      <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+      <input id="search" class="search" placeholder="Search policies, controls, signals…">
+      <span class="kbd">/</span>
+    </div>
+    <button class="btn" id="btn-expand"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"></polyline></svg>Expand all</button>
+    <button class="btn" id="btn-collapse"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="15 18 9 12 15 6"></polyline></svg>Collapse</button>
+  </div>
+</header>
+
+<div id="hint" class="hint fade">Click any node to expand · click leaf for detail · drag to pan · scroll to zoom</div>
+
+<div id="canvas" class="">
+  <svg class="tree" id="tree" xmlns="http://www.w3.org/2000/svg" viewBox="-69.56504119375464 70.8949963645434 2412.4410827585057 1416.8545303889468"><defs>
+    <radialgradient id="rootGrad" cx="35%" cy="30%" r="80%">
+      <stop offset="0%" stop-color="#f5e6ff"></stop>
+      <stop offset="40%" stop-color="#d8b4fe"></stop>
+      <stop offset="100%" stop-color="#a855f7"></stop>
+    </radialgradient>
+  </defs><path d="M1206.2205413792528 708.4272651944734 C 1069.3546479846882 722.7865071072043, 1094.2393558746091 981.2528615363607, 957.3734624800445 995.6121034490916" class="edge" stroke="var(--c-mip)" stroke-width="2.1" opacity="0.55" data-from="root" data-to="mip"></path><path d="M957.3734624800445 995.6121034490916 C 934.3176067037414 1007.4947487741858, 938.5095804812511 1221.3823646258813, 915.453724704948 1233.2650099509756" class="edge" stroke="var(--c-mip)" stroke-width="1.6" opacity="0.55" data-from="mip" data-to="mip-labels"></path><path d="M915.453724704948 1233.2650099509756 C 860.8873779189838 1244.2224802892274, 870.8085318800682 1441.4569463777607, 816.2421850941041 1452.4144167160125" class="edge" stroke="var(--c-mip)" stroke-width="1.1" opacity="0.55" data-from="mip-labels" data-to="mip-lab-scope"></path><path d="M915.453724704948 1233.2650099509756 C 851.4850250366009 1243.7617648461055, 863.115697703573 1432.7033529584464, 799.1469980352259 1443.2001078535764" class="edge" stroke="var(--c-mip)" stroke-width="1.1" opacity="0.55" data-from="mip-labels" data-to="mip-lab-tax"></path><path d="M915.453724704948 1233.2650099509756 C 842.202343410424 1243.2814123015437, 855.5207763730647 1423.5766546117686, 782.2693950785407 1433.5930569623367" class="edge" stroke="var(--c-mip)" stroke-width="1.1" opacity="0.55" data-from="mip-labels" data-to="mip-lab-marking"></path><path d="M957.3734624800445 995.6121034490916 C 914.6967130940902 1006.4240833672084, 922.4561220733547 1201.0397218933106, 879.7793726874004 1211.8517018114273" class="edge" stroke="var(--c-mip)" stroke-width="1.6" opacity="0.55" data-from="mip" data-to="mip-enc"></path><path d="M957.3734624800445 995.6121034490916 C 895.9392146968386 1005.2323731093675, 907.1090779301487 1178.3972269943345, 845.6748301469428 1188.0174966546103" class="edge" stroke="var(--c-mip)" stroke-width="1.6" opacity="0.55" data-from="mip" data-to="mip-auto"></path><path d="M957.3734624800445 995.6121034490916 C 878.135313672665 1003.9253487669885, 892.5422498194612 1153.5637644891315, 813.3041010120817 1161.8770098070283" class="edge" stroke="var(--c-mip)" stroke-width="1.6" opacity="0.55" data-from="mip" data-to="mip-sit"></path><path d="M957.3734624800445 995.6121034490916 C 861.3706264671574 1002.5092956355431, 878.8256875604096 1126.65875499167, 782.8228515475225 1133.5559471781216" class="edge" stroke="var(--c-mip)" stroke-width="1.6" opacity="0.55" data-from="mip" data-to="mip-policy"></path><path d="M957.3734624800445 995.6121034490916 C 845.7257720934174 1000.9910233145521, 866.0253521637133 1097.8115808928405, 754.3776617770861 1103.190500758301" class="edge" stroke="var(--c-mip)" stroke-width="1.6" opacity="0.55" data-from="mip" data-to="mip-explorer"></path><path d="M957.3734624800445 995.6121034490916 C 831.275984446612 999.377832961182, 854.2027986345089 1067.160964178809, 728.1053206010764 1070.9266936908996" class="edge" stroke="var(--c-mip)" stroke-width="1.6" opacity="0.55" data-from="mip" data-to="mip-coauth"></path><path d="M1206.2205413792528 708.4272651944734 C 1011.4609592740592 715.3206115961356, 1046.8717923840945 839.4008468260548, 852.1122102789009 846.294193227717" class="edge" stroke="var(--c-irm)" stroke-width="2.1" opacity="0.55" data-from="root" data-to="irm"></path><path d="M852.1122102789009 846.294193227717 C 770.7231870242828 855.8254674697062, 785.5211912523952 1027.3884038255121, 704.1321679977771 1036.9196780675013" class="edge" stroke="var(--c-irm)" stroke-width="1.6" opacity="0.55" data-from="irm" data-to="irm-pol"></path><path d="M704.1321679977771 1036.9196780675013 C 601.3611917337951 1044.523957148981, 620.0468237817918 1181.400980615616, 517.2758475178098 1189.0052596970957" class="edge" stroke="var(--c-irm)" stroke-width="1.1" opacity="0.55" data-from="irm-pol" data-to="irm-pol-dt"></path><path d="M704.1321679977771 1036.9196780675013 C 598.7608288341755 1044.181461085799, 617.9192541366485 1174.8935554151558, 512.5479149730471 1182.1553384334534" class="edge" stroke="var(--c-irm)" stroke-width="1.1" opacity="0.55" data-from="irm-pol" data-to="irm-pol-leak"></path><path d="M704.1321679977771 1036.9196780675013 C 596.1979230000895 1043.8366395264352, 615.8223311814872 1168.3419457872437, 507.8880861837997 1175.2589072461776" class="edge" stroke="var(--c-irm)" stroke-width="1.1" opacity="0.55" data-from="irm-pol" data-to="irm-pol-prio"></path><path d="M704.1321679977771 1036.9196780675013 C 593.6727258538523 1043.4895263249618, 613.7562607891114 1161.7467949592517, 503.2968186451866 1168.3166432167122" class="edge" stroke="var(--c-irm)" stroke-width="1.1" opacity="0.55" data-from="irm-pol" data-to="irm-pol-secviol"></path><path d="M704.1321679977771 1036.9196780675013 C 591.1854853155961 1043.1401555604414, 611.7212458032654 1155.1087504333625, 498.7745631210845 1161.3292279263026" class="edge" stroke="var(--c-irm)" stroke-width="1.1" opacity="0.55" data-from="irm-pol" data-to="irm-pol-risky"></path><path d="M704.1321679977771 1036.9196780675013 C 588.7364455789289 1042.7885615335802, 609.7174860187193 1148.4284639229982, 494.32176359987113 1154.297347389077" class="edge" stroke="var(--c-irm)" stroke-width="1.1" opacity="0.55" data-from="irm-pol" data-to="irm-pol-health"></path><path d="M704.1321679977771 1036.9196780675013 C 586.3258470869604 1042.434778763361, 607.7451781616543 1141.7065912888377, 489.9388572508376 1147.2216919846974" class="edge" stroke="var(--c-irm)" stroke-width="1.1" opacity="0.55" data-from="irm-pol" data-to="irm-pol-phys"></path><path d="M852.1122102789009 846.294193227717 C 758.8659127352919 854.0461330075032, 775.819785015948 993.5810490436559, 682.573487472339 1001.3329888234421" class="edge" stroke="var(--c-irm)" stroke-width="1.6" opacity="0.55" data-from="irm" data-to="irm-conn"></path><path d="M852.1122102789009 846.294193227717 C 748.3936180465827 852.1963714324013, 767.2515439070041 958.4355791167193, 663.5329516746859 964.3377573214036" class="edge" stroke="var(--c-irm)" stroke-width="1.6" opacity="0.55" data-from="irm" data-to="irm-ind"></path><path d="M852.1122102789009 846.294193227717 C 739.3566627443151 850.285077986574, 759.8576713869671 922.1210036460008, 647.1021238523814 926.1118884048578" class="edge" stroke="var(--c-irm)" stroke-width="1.6" opacity="0.55" data-from="irm" data-to="irm-ap"></path><path d="M852.1122102789009 846.294193227717 C 731.7985042702527 848.3214438102711, 753.6737235445524 884.8119542962472, 633.3600175359043 886.8392048788014" class="edge" stroke="var(--c-irm)" stroke-width="1.6" opacity="0.55" data-from="irm" data-to="irm-alert"></path><path d="M852.1122102789009 846.294193227717 C 725.7554887410615 846.3149117429234, 748.7294381115778 846.68784501664, 622.3727165737386 846.7085635318465" class="edge" stroke="var(--c-irm)" stroke-width="1.6" opacity="0.55" data-from="irm" data-to="irm-case"></path><path d="M852.1122102789009 846.294193227717 C 721.2566761649691 844.275130913861, 745.0485914584112 807.9320092644526, 614.1930573444795 805.9129469505966" class="edge" stroke="var(--c-irm)" stroke-width="1.6" opacity="0.55" data-from="irm" data-to="irm-priv"></path><path d="M1206.2205413792528 708.4272651944734 C 998.5828586914058 706.2614284065531, 1036.3351646346507 667.2763662239884, 828.6974819468037 665.1105294360681" class="edge" stroke="var(--c-dlp)" stroke-width="2.1" opacity="0.55" data-from="root" data-to="dlp"></path><path d="M828.6974819468037 665.1105294360681 C 707.0940200350873 669.3097014371302, 729.2037403826721 744.8947974562498, 607.6002784709557 749.0939694573119" class="edge" stroke="var(--c-dlp)" stroke-width="1.6" opacity="0.55" data-from="dlp" data-to="dlp-locs"></path><path d="M828.6974819468037 665.1105294360681 C 706.8082037779102 665.6706376657799, 728.9698907177091 675.7525858005923, 607.0806125488156 676.3126940303041" class="edge" stroke="var(--c-dlp)" stroke-width="1.6" opacity="0.55" data-from="dlp" data-to="dlp-cond"></path><path d="M828.6974819468037 665.1105294360681 C 711.3713622006236 662.0552021192682, 732.7033839726564 607.05931041687, 615.3772642264763 604.0039831000701" class="edge" stroke="var(--c-dlp)" stroke-width="1.6" opacity="0.55" data-from="dlp" data-to="dlp-act"></path><path d="M828.6974819468037 665.1105294360681 C 720.7163486285078 658.5165957720351, 740.3492819591071 539.8257898194412, 632.3681486408112 533.2318561554082" class="edge" stroke="var(--c-dlp)" stroke-width="1.6" opacity="0.55" data-from="dlp" data-to="dlp-prio"></path><path d="M1206.2205413792528 708.4272651944734 C 1033.696914914033 697.7028440360048, 1065.0648469986186 504.66326318356977, 892.5412205333987 493.93884202510117" class="edge" stroke="var(--c-dspm)" stroke-width="2.1" opacity="0.55" data-from="root" data-to="dspm"></path><path d="M892.5412205333987 493.93884202510117 C 763.4353343628395 492.49378601982676, 786.9091318483956 466.4827779248873, 657.8032456778365 465.03772191961286" class="edge" stroke="var(--c-dspm)" stroke-width="1.6" opacity="0.55" data-from="dspm" data-to="dspm-discover"></path><path d="M892.5412205333987 493.93884202510117 C 781.8631026942372 489.2631526272005, 801.9863968468121 405.100743464989, 691.3082790076506 400.42505406708835" class="edge" stroke="var(--c-dspm)" stroke-width="1.6" opacity="0.55" data-from="dspm" data-to="dspm-protect"></path><path d="M892.5412205333987 493.93884202510117 C 804.4581721892863 486.259131181473, 820.4732718882159 348.0243359961658, 732.3902235441035 340.3446251525376" class="edge" stroke="var(--c-dspm)" stroke-width="1.6" opacity="0.55" data-from="dspm" data-to="dspm-invest"></path><path d="M892.5412205333987 493.93884202510117 C 830.8880573979739 483.52592572558586, 842.0977234225965 296.0934323343107, 780.4445602871716 285.6805160347954" class="edge" stroke="var(--c-dspm)" stroke-width="1.6" opacity="0.55" data-from="dspm" data-to="dspm-aispec"></path><path d="M1206.2205413792528 708.4272651944734 C 1108.687070825087 691.623039505515, 1126.4204291076626 389.1469771042625, 1028.8869585534967 372.342751415304" class="edge" stroke="var(--c-life)" stroke-width="2.1" opacity="0.55" data-from="root" data-to="life"></path><path d="M1206.2205413792528 708.4272651944734 C 1206.2205413792528 689.4272651944734, 1206.2205413792528 347.4272651944734, 1206.2205413792528 328.4272651944734" class="edge" stroke="var(--c-edisc)" stroke-width="2.1" opacity="0.55" data-from="root" data-to="edisc"></path><path d="M1206.2205413792528 328.4272651944734 C 1146.4689837553 317.92313306175254, 1157.3329033232915 128.84875467277652, 1097.5813456993387 118.34462254005564" class="edge" stroke="var(--c-edisc)" stroke-width="1.6" opacity="0.55" data-from="edisc" data-to="edisc-std"></path><path d="M1206.2205413792528 328.4272651944734 C 1186.2051804538323 317.48249712166825, 1189.844336985727 120.4766718111751, 1169.8289760603066 109.53190373836992" class="edge" stroke="var(--c-edisc)" stroke-width="1.6" opacity="0.55" data-from="edisc" data-to="edisc-prem"></path><path d="M1206.2205413792528 328.4272651944734 C 1226.2359023046733 317.48249712166825, 1222.5967457727788 120.4766718111751, 1242.6121066981993 109.53190373836992" class="edge" stroke="var(--c-edisc)" stroke-width="1.6" opacity="0.55" data-from="edisc" data-to="audit-std"></path><path d="M1206.2205413792528 328.4272651944734 C 1265.9720990032056 317.92313306175254, 1255.1081794352142 128.84875467277652, 1314.859737059167 118.34462254005564" class="edge" stroke="var(--c-edisc)" stroke-width="1.6" opacity="0.55" data-from="edisc" data-to="audit-prem"></path><path d="M1206.2205413792528 708.4272651944734 C 1303.7540119334187 691.623039505515, 1286.020653650843 389.1469771042625, 1383.554124205009 372.342751415304" class="edge" stroke="var(--c-comm)" stroke-width="2.1" opacity="0.55" data-from="root" data-to="comm"></path><path d="M1383.554124205009 372.342751415304 C 1390.9794278397628 360.7048282332125, 1389.629372633444 151.2222109555653, 1397.054676268198 139.58428777347376" class="edge" stroke="var(--c-comm)" stroke-width="1.6" opacity="0.55" data-from="comm" data-to="comm-pol"></path><path d="M1383.554124205009 372.342751415304 C 1440.0208703153155 362.613989174328, 1429.7541892043505 187.49626883676083, 1486.220935314657 177.76750659578488" class="edge" stroke="var(--c-comm)" stroke-width="1.6" opacity="0.55" data-from="comm" data-to="comm-class"></path><path d="M1383.554124205009 372.342751415304 C 1485.0375257044548 365.2165882773978, 1466.5859981591009 236.94565179508646, 1568.0693996585467 229.81948865718027" class="edge" stroke="var(--c-comm)" stroke-width="1.6" opacity="0.55" data-from="comm" data-to="comm-review"></path><path d="M1206.2205413792528 708.4272651944734 C 1378.7441678444727 697.7028440360048, 1347.376235759887 504.66326318356977, 1519.899862225107 493.93884202510117" class="edge" stroke="var(--c-ib)" stroke-width="2.1" opacity="0.55" data-from="root" data-to="ib"></path><path d="M1206.2205413792528 708.4272651944734 C 1413.8582240670999 706.2614284065531, 1376.105918123855 667.2763662239884, 1583.743600811702 665.1105294360681" class="edge" stroke="var(--c-map)" stroke-width="2.1" opacity="0.55" data-from="root" data-to="map"></path><path d="M1583.743600811702 665.1105294360681 C 1691.7247341299978 658.5165957720351, 1672.0918007993987 539.8257898194416, 1780.0729341176946 533.2318561554087" class="edge" stroke="var(--c-map)" stroke-width="1.6" opacity="0.55" data-from="map" data-to="map-scan"></path><path d="M1583.743600811702 665.1105294360681 C 1701.0697205578822 662.0552021192682, 1679.7376987858493 607.0593104168701, 1797.0638185320295 604.0039831000702" class="edge" stroke="var(--c-map)" stroke-width="1.6" opacity="0.55" data-from="map" data-to="map-class"></path><path d="M1583.743600811702 665.1105294360681 C 1705.6328789805955 665.6706376657799, 1683.4711920407965 675.7525858005926, 1805.36047020969 676.3126940303043" class="edge" stroke="var(--c-map)" stroke-width="1.6" opacity="0.55" data-from="map" data-to="map-cat"></path><path d="M1583.743600811702 665.1105294360681 C 1705.3470627234183 669.3097014371302, 1683.2373423758336 744.8947974562498, 1804.8408042875499 749.0939694573119" class="edge" stroke="var(--c-map)" stroke-width="1.6" opacity="0.55" data-from="map" data-to="map-lin"></path><path d="M1206.2205413792528 708.4272651944734 C 1400.9801234844465 715.3206115961356, 1365.5692903744111 839.4008468260549, 1560.3288724796048 846.2941932277171" class="edge" stroke="var(--c-priva)" stroke-width="2.1" opacity="0.55" data-from="root" data-to="priva"></path><path d="M1560.3288724796048 846.2941932277171 C 1688.357998616567 845.6381975505876, 1665.0799756825738 833.8302753622584, 1793.1091018195361 833.1742796851289" class="edge" stroke="var(--c-priva)" stroke-width="1.6" opacity="0.55" data-from="priva" data-to="priva-prm"></path><path d="M1560.3288724796048 846.2941932277171 C 1673.0844200141905 850.2850779865742, 1652.5834113715387 922.1210036460009, 1765.3389589061244 926.111888404858" class="edge" stroke="var(--c-priva)" stroke-width="1.6" opacity="0.55" data-from="priva" data-to="priva-srr"></path><path d="M1560.3288724796048 846.2941932277171 C 1649.7739506238772 854.647499647312, 1633.5112091431006 1005.00701520002, 1722.956287287373 1013.3603216196149" class="edge" stroke="var(--c-priva)" stroke-width="1.6" opacity="0.55" data-from="priva" data-to="priva-assess"></path><path d="M1206.2205413792528 708.4272651944734 C 1343.0864347738175 722.7865071072043, 1318.2017268838965 981.2528615363607, 1455.0676202784612 995.6121034490916" class="edge" stroke="var(--c-shared)" stroke-width="2.1" opacity="0.55" data-from="root" data-to="shared"></path><path d="M1455.0676202784612 995.6121034490916 C 1571.6682447744931 1000.4634655959424, 1550.46813122976 1087.787984239256, 1667.068755725792 1092.6393463861068" class="edge" stroke="var(--c-shared)" stroke-width="1.6" opacity="0.55" data-from="shared" data-to="sh-cm"></path><path d="M1455.0676202784612 995.6121034490916 C 1534.3057690858407 1003.9253487669885, 1519.8988329390443 1153.5637644891315, 1599.1369817464238 1161.8770098070283" class="edge" stroke="var(--c-shared)" stroke-width="1.6" opacity="0.55" data-from="shared" data-to="sh-rbac"></path><path d="M1455.0676202784612 995.6121034490916 C 1491.2954262888506 1006.7946877468694, 1484.70855246878 1208.0812051068697, 1520.9363584791695 1219.2637894046475" class="edge" stroke="var(--c-shared)" stroke-width="1.6" opacity="0.55" data-from="shared" data-to="sh-trust"></path><g class="node" data-id="root" transform="translate(1206.2205413792528,708.4272651944734)"><rect class="pill" x="-90" y="-45" width="180" height="90" rx="45" fill="url(#rootGrad)" stroke="rgba(255,255,255,.6)" stroke-width="1.5"></rect><text x="0" y="-5.565999999999999" text-anchor="middle" font-size="22" font-weight="600" font-family="Fraunces, serif" fill="#0a0710">Microsoft</text><text x="0" y="19.733999999999998" text-anchor="middle" font-size="22" font-weight="600" font-family="Fraunces, serif" fill="#0a0710">Purview</text></g><g class="node" data-id="mip" transform="translate(957.3734624800445,995.6121034490916)"><rect class="pill" x="-84" y="-30" width="168" height="60" rx="30" fill="color-mix(in srgb, var(--c-mip) 14%, #0e0a1a)" stroke="var(--c-mip)" stroke-width="1.4" style="color:var(--c-mip)"></rect><circle cx="73" cy="0" r="3.5" fill="var(--c-mip)" stroke="var(--c-mip)" stroke-width="1.2"></circle><text x="0" y="-3.542" text-anchor="middle" font-size="14" font-weight="600" font-family="Inter Tight, sans-serif" fill="#f3eef9">Information</text><text x="0" y="12.557999999999998" text-anchor="middle" font-size="14" font-weight="600" font-family="Inter Tight, sans-serif" fill="#f3eef9">Protection (MIP)</text></g><g class="node" data-id="mip-labels" transform="translate(915.453724704948,1233.2650099509756)"><rect class="pill" x="-66" y="-24" width="132" height="48" rx="24" fill="color-mix(in srgb, var(--c-mip) 14%, #0e0a1a)" stroke="var(--c-mip)" stroke-width="1" style="color:var(--c-mip)"></rect><circle cx="55" cy="0" r="3.5" fill="var(--c-mip)" stroke="var(--c-mip)" stroke-width="1.2"></circle><text x="0" y="3.864" text-anchor="middle" font-size="12" font-weight="500" font-family="Inter Tight, sans-serif" fill="#f3eef9">Sensitivity Labels</text></g><g class="node" data-id="mip-lab-scope" transform="translate(816.2421850941041,1452.4144167160125)"><rect class="pill" x="-58" y="-20" width="116" height="40" rx="20" fill="color-mix(in srgb, var(--c-mip) 14%, #0e0a1a)" stroke="var(--c-mip)" stroke-width="1" style="color:var(--c-mip)"></rect><text x="0" y="3.542" text-anchor="middle" font-size="11" font-weight="500" font-family="Inter Tight, sans-serif" fill="#f3eef9">Label Scopes</text></g><g class="node" data-id="mip-lab-tax" transform="translate(799.1469980352259,1443.2001078535764)"><rect class="pill" x="-58" y="-20" width="116" height="40" rx="20" fill="color-mix(in srgb, var(--c-mip) 14%, #0e0a1a)" stroke="var(--c-mip)" stroke-width="1" style="color:var(--c-mip)"></rect><text x="0" y="-2.7829999999999995" text-anchor="middle" font-size="11" font-weight="500" font-family="Inter Tight, sans-serif" fill="#f3eef9">Taxonomy &amp;</text><text x="0" y="9.866999999999999" text-anchor="middle" font-size="11" font-weight="500" font-family="Inter Tight, sans-serif" fill="#f3eef9">Sublabels</text></g><g class="node" data-id="mip-lab-marking" transform="translate(782.2693950785407,1433.5930569623367)"><rect class="pill" x="-58" y="-20" width="116" height="40" rx="20" fill="color-mix(in srgb, var(--c-mip) 14%, #0e0a1a)" stroke="var(--c-mip)" stroke-width="1" style="color:var(--c-mip)"></rect><text x="0" y="3.542" text-anchor="middle" font-size="11" font-weight="500" font-family="Inter Tight, sans-serif" fill="#f3eef9">Visual Markings</text></g><g class="node" data-id="mip-enc" transform="translate(879.7793726874004,1211.8517018114273)"><rect class="pill" x="-66" y="-24" width="132" height="48" rx="24" fill="color-mix(in srgb, var(--c-mip) 14%, #0e0a1a)" stroke="var(--c-mip)" stroke-width="1" style="color:var(--c-mip)"></rect><circle cx="55" cy="0" r="3.5" fill="transparent" stroke="var(--c-mip)" stroke-width="1.2"></circle><text x="0" y="3.864" text-anchor="middle" font-size="12" font-weight="500" font-family="Inter Tight, sans-serif" fill="#f3eef9">Encryption (RMS)</text></g><g class="node" data-id="mip-auto" transform="translate(845.6748301469428,1188.0174966546103)"><rect class="pill" x="-66" y="-24" width="132" height="48" rx="24" fill="color-mix(in srgb, var(--c-mip) 14%, #0e0a1a)" stroke="var(--c-mip)" stroke-width="1" style="color:var(--c-mip)"></rect><circle cx="55" cy="0" r="3.5" fill="transparent" stroke="var(--c-mip)" stroke-width="1.2"></circle><text x="0" y="3.864" text-anchor="middle" font-size="12" font-weight="500" font-family="Inter Tight, sans-serif" fill="#f3eef9">Auto-Labeling</text></g><g class="node" data-id="mip-sit" transform="translate(813.3041010120817,1161.8770098070283)"><rect class="pill" x="-66" y="-24" width="132" height="48" rx="24" fill="color-mix(in srgb, var(--c-mip) 14%, #0e0a1a)" stroke="var(--c-mip)" stroke-width="1" style="color:var(--c-mip)"></rect><circle cx="55" cy="0" r="3.5" fill="transparent" stroke="var(--c-mip)" stroke-width="1.2"></circle><text x="0" y="-3.0359999999999996" text-anchor="middle" font-size="12" font-weight="500" font-family="Inter Tight, sans-serif" fill="#f3eef9">Sensitive Info</text><text x="0" y="10.764" text-anchor="middle" font-size="12" font-weight="500" font-family="Inter Tight, sans-serif" fill="#f3eef9">Types (SITs)</text></g><g class="node" data-id="mip-policy" transform="translate(782.8228515475225,1133.5559471781216)"><rect class="pill" x="-66" y="-24" width="132" height="48" rx="24" fill="color-mix(in srgb, var(--c-mip) 14%, #0e0a1a)" stroke="var(--c-mip)" stroke-width="1" style="color:var(--c-mip)"></rect><circle cx="55" cy="0" r="3.5" fill="transparent" stroke="var(--c-mip)" stroke-width="1.2"></circle><text x="0" y="3.864" text-anchor="middle" font-size="12" font-weight="500" font-family="Inter Tight, sans-serif" fill="#f3eef9">Label Policies</text></g><g class="node" data-id="mip-explorer" transform="translate(754.3776617770861,1103.190500758301)"><rect class="pill" x="-66" y="-24" width="132" height="48" rx="24" fill="color-mix(in srgb, var(--c-mip) 14%, #0e0a1a)" stroke="var(--c-mip)" stroke-width="1" style="color:var(--c-mip)"></rect><text x="0" y="-3.0359999999999996" text-anchor="middle" font-size="12" font-weight="500" font-family="Inter Tight, sans-serif" fill="#f3eef9">Activity &amp;</text><text x="0" y="10.764" text-anchor="middle" font-size="12" font-weight="500" font-family="Inter Tight, sans-serif" fill="#f3eef9">Content Explorer</text></g><g class="node" data-id="mip-coauth" transform="translate(728.1053206010764,1070.9266936908996)"><rect class="pill" x="-66" y="-24" width="132" height="48" rx="24" fill="color-mix(in srgb, var(--c-mip) 14%, #0e0a1a)" stroke="var(--c-mip)" stroke-width="1" style="color:var(--c-mip)"></rect><text x="0" y="-3.0359999999999996" text-anchor="middle" font-size="12" font-weight="500" font-family="Inter Tight, sans-serif" fill="#f3eef9">Co-Authoring on</text><text x="0" y="10.764" text-anchor="middle" font-size="12" font-weight="500" font-family="Inter Tight, sans-serif" fill="#f3eef9">Encrypted Files</text></g><g class="node" data-id="irm" transform="translate(852.1122102789009,846.294193227717)"><rect class="pill" x="-84" y="-30" width="168" height="60" rx="30" fill="color-mix(in srgb, var(--c-irm) 14%, #0e0a1a)" stroke="var(--c-irm)" stroke-width="1.4" style="color:var(--c-irm)"></rect><circle cx="73" cy="0" r="3.5" fill="var(--c-irm)" stroke="var(--c-irm)" stroke-width="1.2"></circle><text x="0" y="-3.542" text-anchor="middle" font-size="14" font-weight="600" font-family="Inter Tight, sans-serif" fill="#f3eef9">Insider Risk</text><text x="0" y="12.557999999999998" text-anchor="middle" font-size="14" font-weight="600" font-family="Inter Tight, sans-serif" fill="#f3eef9">Management (IRM)</text></g><g class="node" data-id="irm-pol" transform="translate(704.1321679977771,1036.9196780675013)"><rect class="pill" x="-66" y="-24" width="132" height="48" rx="24" fill="color-mix(in srgb, var(--c-irm) 14%, #0e0a1a)" stroke="var(--c-irm)" stroke-width="1" style="color:var(--c-irm)"></rect><circle cx="55" cy="0" r="3.5" fill="var(--c-irm)" stroke="var(--c-irm)" stroke-width="1.2"></circle><text x="0" y="-3.0359999999999996" text-anchor="middle" font-size="12" font-weight="500" font-family="Inter Tight, sans-serif" fill="#f3eef9">Policy</text><text x="0" y="10.764" text-anchor="middle" font-size="12" font-weight="500" font-family="Inter Tight, sans-serif" fill="#f3eef9">Templates</text></g><g class="node" data-id="irm-pol-dt" transform="translate(517.2758475178098,1189.0052596970957)"><rect class="pill" x="-58" y="-20" width="116" height="40" rx="20" fill="color-mix(in srgb, var(--c-irm) 14%, #0e0a1a)" stroke="var(--c-irm)" stroke-width="1" style="color:var(--c-irm)"></rect><text x="0" y="-2.7829999999999995" text-anchor="middle" font-size="11" font-weight="500" font-family="Inter Tight, sans-serif" fill="#f3eef9">Data Theft by</text><text x="0" y="9.866999999999999" text-anchor="middle" font-size="11" font-weight="500" font-family="Inter Tight, sans-serif" fill="#f3eef9">Departing Employees</text></g><g class="node" data-id="irm-pol-leak" transform="translate(512.5479149730471,1182.1553384334534)"><rect class="pill" x="-58" y="-20" width="116" height="40" rx="20" fill="color-mix(in srgb, var(--c-irm) 14%, #0e0a1a)" stroke="var(--c-irm)" stroke-width="1" style="color:var(--c-irm)"></rect><text x="0" y="3.542" text-anchor="middle" font-size="11" font-weight="500" font-family="Inter Tight, sans-serif" fill="#f3eef9">Data Leaks</text></g><g class="node" data-id="irm-pol-prio" transform="translate(507.8880861837997,1175.2589072461776)"><rect class="pill" x="-58" y="-20" width="116" height="40" rx="20" fill="color-mix(in srgb, var(--c-irm) 14%, #0e0a1a)" stroke="var(--c-irm)" stroke-width="1" style="color:var(--c-irm)"></rect><text x="0" y="-2.7829999999999995" text-anchor="middle" font-size="11" font-weight="500" font-family="Inter Tight, sans-serif" fill="#f3eef9">Priority Users</text><text x="0" y="9.866999999999999" text-anchor="middle" font-size="11" font-weight="500" font-family="Inter Tight, sans-serif" fill="#f3eef9">Data Leaks</text></g><g class="node" data-id="irm-pol-secviol" transform="translate(503.2968186451866,1168.3166432167122)"><rect class="pill" x="-58" y="-20" width="116" height="40" rx="20" fill="color-mix(in srgb, var(--c-irm) 14%, #0e0a1a)" stroke="var(--c-irm)" stroke-width="1" style="color:var(--c-irm)"></rect><text x="0" y="-2.7829999999999995" text-anchor="middle" font-size="11" font-weight="500" font-family="Inter Tight, sans-serif" fill="#f3eef9">Security</text><text x="0" y="9.866999999999999" text-anchor="middle" font-size="11" font-weight="500" font-family="Inter Tight, sans-serif" fill="#f3eef9">Violations</text></g><g class="node" data-id="irm-pol-risky" transform="translate(498.7745631210845,1161.3292279263026)"><rect class="pill" x="-58" y="-20" width="116" height="40" rx="20" fill="color-mix(in srgb, var(--c-irm) 14%, #0e0a1a)" stroke="var(--c-irm)" stroke-width="1" style="color:var(--c-irm)"></rect><text x="0" y="-2.7829999999999995" text-anchor="middle" font-size="11" font-weight="500" font-family="Inter Tight, sans-serif" fill="#f3eef9">Risky Browser</text><text x="0" y="9.866999999999999" text-anchor="middle" font-size="11" font-weight="500" font-family="Inter Tight, sans-serif" fill="#f3eef9">Usage</text></g><g class="node" data-id="irm-pol-health" transform="translate(494.32176359987113,1154.297347389077)"><rect class="pill" x="-58" y="-20" width="116" height="40" rx="20" fill="color-mix(in srgb, var(--c-irm) 14%, #0e0a1a)" stroke="var(--c-irm)" stroke-width="1" style="color:var(--c-irm)"></rect><text x="0" y="-2.7829999999999995" text-anchor="middle" font-size="11" font-weight="500" font-family="Inter Tight, sans-serif" fill="#f3eef9">Patient Data</text><text x="0" y="9.866999999999999" text-anchor="middle" font-size="11" font-weight="500" font-family="Inter Tight, sans-serif" fill="#f3eef9">Misuse (Healthcare)</text></g><g class="node" data-id="irm-pol-phys" transform="translate(489.9388572508376,1147.2216919846974)"><rect class="pill" x="-58" y="-20" width="116" height="40" rx="20" fill="color-mix(in srgb, var(--c-irm) 14%, #0e0a1a)" stroke="var(--c-irm)" stroke-width="1" style="color:var(--c-irm)"></rect><text x="0" y="-2.7829999999999995" text-anchor="middle" font-size="11" font-weight="500" font-family="Inter Tight, sans-serif" fill="#f3eef9">Physical Access</text><text x="0" y="9.866999999999999" text-anchor="middle" font-size="11" font-weight="500" font-family="Inter Tight, sans-serif" fill="#f3eef9">Anomalies</text></g><g class="node" data-id="irm-conn" transform="translate(682.573487472339,1001.3329888234421)"><rect class="pill" x="-66" y="-24" width="132" height="48" rx="24" fill="color-mix(in srgb, var(--c-irm) 14%, #0e0a1a)" stroke="var(--c-irm)" stroke-width="1" style="color:var(--c-irm)"></rect><circle cx="55" cy="0" r="3.5" fill="transparent" stroke="var(--c-irm)" stroke-width="1.2"></circle><text x="0" y="-3.0359999999999996" text-anchor="middle" font-size="12" font-weight="500" font-family="Inter Tight, sans-serif" fill="#f3eef9">Connectors</text><text x="0" y="10.764" text-anchor="middle" font-size="12" font-weight="500" font-family="Inter Tight, sans-serif" fill="#f3eef9">(Signal Ingestion)</text></g><g class="node" data-id="irm-ind" transform="translate(663.5329516746859,964.3377573214036)"><rect class="pill" x="-66" y="-24" width="132" height="48" rx="24" fill="color-mix(in srgb, var(--c-irm) 14%, #0e0a1a)" stroke="var(--c-irm)" stroke-width="1" style="color:var(--c-irm)"></rect><circle cx="55" cy="0" r="3.5" fill="transparent" stroke="var(--c-irm)" stroke-width="1.2"></circle><text x="0" y="-3.0359999999999996" text-anchor="middle" font-size="12" font-weight="500" font-family="Inter Tight, sans-serif" fill="#f3eef9">Indicators &amp;</text><text x="0" y="10.764" text-anchor="middle" font-size="12" font-weight="500" font-family="Inter Tight, sans-serif" fill="#f3eef9">Thresholds</text></g><g class="node" data-id="irm-ap" transform="translate(647.1021238523814,926.1118884048578)"><rect class="pill" x="-66" y="-24" width="132" height="48" rx="24" fill="color-mix(in srgb, var(--c-irm) 14%, #0e0a1a)" stroke="var(--c-irm)" stroke-width="1" style="color:var(--c-irm)"></rect><circle cx="55" cy="0" r="3.5" fill="transparent" stroke="var(--c-irm)" stroke-width="1.2"></circle><text x="0" y="-3.0359999999999996" text-anchor="middle" font-size="12" font-weight="500" font-family="Inter Tight, sans-serif" fill="#f3eef9">Adaptive</text><text x="0" y="10.764" text-anchor="middle" font-size="12" font-weight="500" font-family="Inter Tight, sans-serif" fill="#f3eef9">Protection</text></g><g class="node" data-id="irm-alert" transform="translate(633.3600175359043,886.8392048788014)"><rect class="pill" x="-66" y="-24" width="132" height="48" rx="24" fill="color-mix(in srgb, var(--c-irm) 14%, #0e0a1a)" stroke="var(--c-irm)" stroke-width="1" style="color:var(--c-irm)"></rect><circle cx="55" cy="0" r="3.5" fill="transparent" stroke="var(--c-irm)" stroke-width="1.2"></circle><text x="0" y="3.864" text-anchor="middle" font-size="12" font-weight="500" font-family="Inter Tight, sans-serif" fill="#f3eef9">Alerts &amp; Triage</text></g><g class="node" data-id="irm-case" transform="translate(622.3727165737386,846.7085635318465)"><rect class="pill" x="-66" y="-24" width="132" height="48" rx="24" fill="color-mix(in srgb, var(--c-irm) 14%, #0e0a1a)" stroke="var(--c-irm)" stroke-width="1" style="color:var(--c-irm)"></rect><circle cx="55" cy="0" r="3.5" fill="transparent" stroke="var(--c-irm)" stroke-width="1.2"></circle><text x="0" y="3.864" text-anchor="middle" font-size="12" font-weight="500" font-family="Inter Tight, sans-serif" fill="#f3eef9">Case Investigation</text></g><g class="node" data-id="irm-priv" transform="translate(614.1930573444795,805.9129469505966)"><rect class="pill" x="-66" y="-24" width="132" height="48" rx="24" fill="color-mix(in srgb, var(--c-irm) 14%, #0e0a1a)" stroke="var(--c-irm)" stroke-width="1" style="color:var(--c-irm)"></rect><text x="0" y="-3.0359999999999996" text-anchor="middle" font-size="12" font-weight="500" font-family="Inter Tight, sans-serif" fill="#f3eef9">Privacy &amp;</text><text x="0" y="10.764" text-anchor="middle" font-size="12" font-weight="500" font-family="Inter Tight, sans-serif" fill="#f3eef9">RBAC</text></g><g class="node" data-id="dlp" transform="translate(828.6974819468037,665.1105294360681)"><rect class="pill" x="-84" y="-30" width="168" height="60" rx="30" fill="color-mix(in srgb, var(--c-dlp) 14%, #0e0a1a)" stroke="var(--c-dlp)" stroke-width="1.4" style="color:var(--c-dlp)"></rect><circle cx="73" cy="0" r="3.5" fill="var(--c-dlp)" stroke="var(--c-dlp)" stroke-width="1.2"></circle><text x="0" y="-3.542" text-anchor="middle" font-size="14" font-weight="600" font-family="Inter Tight, sans-serif" fill="#f3eef9">Data Loss</text><text x="0" y="12.557999999999998" text-anchor="middle" font-size="14" font-weight="600" font-family="Inter Tight, sans-serif" fill="#f3eef9">Prevention (DLP)</text></g><g class="node" data-id="dlp-locs" transform="translate(607.6002784709557,749.0939694573119)"><rect class="pill" x="-66" y="-24" width="132" height="48" rx="24" fill="color-mix(in srgb, var(--c-dlp) 14%, #0e0a1a)" stroke="var(--c-dlp)" stroke-width="1" style="color:var(--c-dlp)"></rect><circle cx="55" cy="0" r="3.5" fill="transparent" stroke="var(--c-dlp)" stroke-width="1.2"></circle><text x="0" y="-3.0359999999999996" text-anchor="middle" font-size="12" font-weight="500" font-family="Inter Tight, sans-serif" fill="#f3eef9">Locations</text><text x="0" y="10.764" text-anchor="middle" font-size="12" font-weight="500" font-family="Inter Tight, sans-serif" fill="#f3eef9">(Workloads)</text></g><g class="node" data-id="dlp-cond" transform="translate(607.0806125488156,676.3126940303041)"><rect class="pill" x="-66" y="-24" width="132" height="48" rx="24" fill="color-mix(in srgb, var(--c-dlp) 14%, #0e0a1a)" stroke="var(--c-dlp)" stroke-width="1" style="color:var(--c-dlp)"></rect><circle cx="55" cy="0" r="3.5" fill="transparent" stroke="var(--c-dlp)" stroke-width="1.2"></circle><text x="0" y="3.864" text-anchor="middle" font-size="12" font-weight="500" font-family="Inter Tight, sans-serif" fill="#f3eef9">Conditions</text></g><g class="node" data-id="dlp-act" transform="translate(615.3772642264763,604.0039831000701)"><rect class="pill" x="-66" y="-24" width="132" height="48" rx="24" fill="color-mix(in srgb, var(--c-dlp) 14%, #0e0a1a)" stroke="var(--c-dlp)" stroke-width="1" style="color:var(--c-dlp)"></rect><circle cx="55" cy="0" r="3.5" fill="transparent" stroke="var(--c-dlp)" stroke-width="1.2"></circle><text x="0" y="3.864" text-anchor="middle" font-size="12" font-weight="500" font-family="Inter Tight, sans-serif" fill="#f3eef9">Actions</text></g><g class="node" data-id="dlp-prio" transform="translate(632.3681486408112,533.2318561554082)"><rect class="pill" x="-66" y="-24" width="132" height="48" rx="24" fill="color-mix(in srgb, var(--c-dlp) 14%, #0e0a1a)" stroke="var(--c-dlp)" stroke-width="1" style="color:var(--c-dlp)"></rect><text x="0" y="-3.0359999999999996" text-anchor="middle" font-size="12" font-weight="500" font-family="Inter Tight, sans-serif" fill="#f3eef9">Priority &amp;</text><text x="0" y="10.764" text-anchor="middle" font-size="12" font-weight="500" font-family="Inter Tight, sans-serif" fill="#f3eef9">Layering</text></g><g class="node" data-id="dspm" transform="translate(892.5412205333987,493.93884202510117)"><rect class="pill" x="-84" y="-30" width="168" height="60" rx="30" fill="color-mix(in srgb, var(--c-dspm) 14%, #0e0a1a)" stroke="var(--c-dspm)" stroke-width="1.4" style="color:var(--c-dspm)"></rect><circle cx="73" cy="0" r="3.5" fill="var(--c-dspm)" stroke="var(--c-dspm)" stroke-width="1.2"></circle><text x="0" y="-3.542" text-anchor="middle" font-size="14" font-weight="600" font-family="Inter Tight, sans-serif" fill="#f3eef9">DSPM &amp;</text><text x="0" y="12.557999999999998" text-anchor="middle" font-size="14" font-weight="600" font-family="Inter Tight, sans-serif" fill="#f3eef9">DSPM for AI</text></g><g class="node" data-id="dspm-discover" transform="translate(657.8032456778365,465.03772191961286)"><rect class="pill" x="-66" y="-24" width="132" height="48" rx="24" fill="color-mix(in srgb, var(--c-dspm) 14%, #0e0a1a)" stroke="var(--c-dspm)" stroke-width="1" style="color:var(--c-dspm)"></rect><circle cx="55" cy="0" r="3.5" fill="transparent" stroke="var(--c-dspm)" stroke-width="1.2"></circle><text x="0" y="3.864" text-anchor="middle" font-size="12" font-weight="500" font-family="Inter Tight, sans-serif" fill="#f3eef9">Discover</text></g><g class="node" data-id="dspm-protect" transform="translate(691.3082790076506,400.42505406708835)"><rect class="pill" x="-66" y="-24" width="132" height="48" rx="24" fill="color-mix(in srgb, var(--c-dspm) 14%, #0e0a1a)" stroke="var(--c-dspm)" stroke-width="1" style="color:var(--c-dspm)"></rect><circle cx="55" cy="0" r="3.5" fill="transparent" stroke="var(--c-dspm)" stroke-width="1.2"></circle><text x="0" y="3.864" text-anchor="middle" font-size="12" font-weight="500" font-family="Inter Tight, sans-serif" fill="#f3eef9">Protect</text></g><g class="node" data-id="dspm-invest" transform="translate(732.3902235441035,340.3446251525376)"><rect class="pill" x="-66" y="-24" width="132" height="48" rx="24" fill="color-mix(in srgb, var(--c-dspm) 14%, #0e0a1a)" stroke="var(--c-dspm)" stroke-width="1" style="color:var(--c-dspm)"></rect><text x="0" y="3.864" text-anchor="middle" font-size="12" font-weight="500" font-family="Inter Tight, sans-serif" fill="#f3eef9">Investigate</text></g><g class="node" data-id="dspm-aispec" transform="translate(780.4445602871716,285.6805160347954)"><rect class="pill" x="-66" y="-24" width="132" height="48" rx="24" fill="color-mix(in srgb, var(--c-dspm) 14%, #0e0a1a)" stroke="var(--c-dspm)" stroke-width="1" style="color:var(--c-dspm)"></rect><circle cx="55" cy="0" r="3.5" fill="transparent" stroke="var(--c-dspm)" stroke-width="1.2"></circle><text x="0" y="-3.0359999999999996" text-anchor="middle" font-size="12" font-weight="500" font-family="Inter Tight, sans-serif" fill="#f3eef9">DSPM for AI</text><text x="0" y="10.764" text-anchor="middle" font-size="12" font-weight="500" font-family="Inter Tight, sans-serif" fill="#f3eef9">(Specific)</text></g><g class="node" data-id="life" transform="translate(1028.8869585534967,372.342751415304)"><rect class="pill" x="-84" y="-30" width="168" height="60" rx="30" fill="color-mix(in srgb, var(--c-life) 14%, #0e0a1a)" stroke="var(--c-life)" stroke-width="1.4" style="color:var(--c-life)"></rect><circle cx="73" cy="0" r="3.5" fill="transparent" stroke="var(--c-life)" stroke-width="1.2"></circle><text x="0" y="-3.542" text-anchor="middle" font-size="14" font-weight="600" font-family="Inter Tight, sans-serif" fill="#f3eef9">Data Lifecycle</text><text x="0" y="12.557999999999998" text-anchor="middle" font-size="14" font-weight="600" font-family="Inter Tight, sans-serif" fill="#f3eef9">&amp; Records</text></g><g class="node" data-id="edisc" transform="translate(1206.2205413792528,328.4272651944734)"><rect class="pill" x="-84" y="-30" width="168" height="60" rx="30" fill="color-mix(in srgb, var(--c-edisc) 14%, #0e0a1a)" stroke="var(--c-edisc)" stroke-width="1.4" style="color:var(--c-edisc)"></rect><circle cx="73" cy="0" r="3.5" fill="var(--c-edisc)" stroke="var(--c-edisc)" stroke-width="1.2"></circle><text x="0" y="-3.542" text-anchor="middle" font-size="14" font-weight="600" font-family="Inter Tight, sans-serif" fill="#f3eef9">eDiscovery</text><text x="0" y="12.557999999999998" text-anchor="middle" font-size="14" font-weight="600" font-family="Inter Tight, sans-serif" fill="#f3eef9">&amp; Audit</text></g><g class="node" data-id="edisc-std" transform="translate(1097.5813456993387,118.34462254005564)"><rect class="pill" x="-66" y="-24" width="132" height="48" rx="24" fill="color-mix(in srgb, var(--c-edisc) 14%, #0e0a1a)" stroke="var(--c-edisc)" stroke-width="1" style="color:var(--c-edisc)"></rect><text x="0" y="-3.0359999999999996" text-anchor="middle" font-size="12" font-weight="500" font-family="Inter Tight, sans-serif" fill="#f3eef9">eDiscovery</text><text x="0" y="10.764" text-anchor="middle" font-size="12" font-weight="500" font-family="Inter Tight, sans-serif" fill="#f3eef9">(Standard)</text></g><g class="node" data-id="edisc-prem" transform="translate(1169.8289760603066,109.53190373836992)"><rect class="pill" x="-66" y="-24" width="132" height="48" rx="24" fill="color-mix(in srgb, var(--c-edisc) 14%, #0e0a1a)" stroke="var(--c-edisc)" stroke-width="1" style="color:var(--c-edisc)"></rect><text x="0" y="-3.0359999999999996" text-anchor="middle" font-size="12" font-weight="500" font-family="Inter Tight, sans-serif" fill="#f3eef9">eDiscovery</text><text x="0" y="10.764" text-anchor="middle" font-size="12" font-weight="500" font-family="Inter Tight, sans-serif" fill="#f3eef9">(Premium)</text></g><g class="node" data-id="audit-std" transform="translate(1242.6121066981993,109.53190373836992)"><rect class="pill" x="-66" y="-24" width="132" height="48" rx="24" fill="color-mix(in srgb, var(--c-edisc) 14%, #0e0a1a)" stroke="var(--c-edisc)" stroke-width="1" style="color:var(--c-edisc)"></rect><text x="0" y="-3.0359999999999996" text-anchor="middle" font-size="12" font-weight="500" font-family="Inter Tight, sans-serif" fill="#f3eef9">Audit</text><text x="0" y="10.764" text-anchor="middle" font-size="12" font-weight="500" font-family="Inter Tight, sans-serif" fill="#f3eef9">(Standard)</text></g><g class="node" data-id="audit-prem" transform="translate(1314.859737059167,118.34462254005564)"><rect class="pill" x="-66" y="-24" width="132" height="48" rx="24" fill="color-mix(in srgb, var(--c-edisc) 14%, #0e0a1a)" stroke="var(--c-edisc)" stroke-width="1" style="color:var(--c-edisc)"></rect><text x="0" y="-3.0359999999999996" text-anchor="middle" font-size="12" font-weight="500" font-family="Inter Tight, sans-serif" fill="#f3eef9">Audit</text><text x="0" y="10.764" text-anchor="middle" font-size="12" font-weight="500" font-family="Inter Tight, sans-serif" fill="#f3eef9">(Premium)</text></g><g class="node" data-id="comm" transform="translate(1383.554124205009,372.342751415304)"><rect class="pill" x="-84" y="-30" width="168" height="60" rx="30" fill="color-mix(in srgb, var(--c-comm) 14%, #0e0a1a)" stroke="var(--c-comm)" stroke-width="1.4" style="color:var(--c-comm)"></rect><circle cx="73" cy="0" r="3.5" fill="var(--c-comm)" stroke="var(--c-comm)" stroke-width="1.2"></circle><text x="0" y="-3.542" text-anchor="middle" font-size="14" font-weight="600" font-family="Inter Tight, sans-serif" fill="#f3eef9">Communication</text><text x="0" y="12.557999999999998" text-anchor="middle" font-size="14" font-weight="600" font-family="Inter Tight, sans-serif" fill="#f3eef9">Compliance</text></g><g class="node" data-id="comm-pol" transform="translate(1397.054676268198,139.58428777347376)"><rect class="pill" x="-66" y="-24" width="132" height="48" rx="24" fill="color-mix(in srgb, var(--c-comm) 14%, #0e0a1a)" stroke="var(--c-comm)" stroke-width="1" style="color:var(--c-comm)"></rect><text x="0" y="-3.0359999999999996" text-anchor="middle" font-size="12" font-weight="500" font-family="Inter Tight, sans-serif" fill="#f3eef9">Policy</text><text x="0" y="10.764" text-anchor="middle" font-size="12" font-weight="500" font-family="Inter Tight, sans-serif" fill="#f3eef9">Templates</text></g><g class="node" data-id="comm-class" transform="translate(1486.220935314657,177.76750659578488)"><rect class="pill" x="-66" y="-24" width="132" height="48" rx="24" fill="color-mix(in srgb, var(--c-comm) 14%, #0e0a1a)" stroke="var(--c-comm)" stroke-width="1" style="color:var(--c-comm)"></rect><text x="0" y="3.864" text-anchor="middle" font-size="12" font-weight="500" font-family="Inter Tight, sans-serif" fill="#f3eef9">Classifiers</text></g><g class="node" data-id="comm-review" transform="translate(1568.0693996585467,229.81948865718027)"><rect class="pill" x="-66" y="-24" width="132" height="48" rx="24" fill="color-mix(in srgb, var(--c-comm) 14%, #0e0a1a)" stroke="var(--c-comm)" stroke-width="1" style="color:var(--c-comm)"></rect><text x="0" y="-3.0359999999999996" text-anchor="middle" font-size="12" font-weight="500" font-family="Inter Tight, sans-serif" fill="#f3eef9">Review</text><text x="0" y="10.764" text-anchor="middle" font-size="12" font-weight="500" font-family="Inter Tight, sans-serif" fill="#f3eef9">Workflow</text></g><g class="node selected" data-id="ib" transform="translate(1519.899862225107,493.93884202510117)"><rect class="pill" x="-84" y="-30" width="168" height="60" rx="30" fill="color-mix(in srgb, var(--c-ib) 14%, #0e0a1a)" stroke="var(--c-ib)" stroke-width="1.4" style="color:var(--c-ib)"></rect><circle cx="73" cy="0" r="3.5" fill="transparent" stroke="var(--c-ib)" stroke-width="1.2"></circle><text x="0" y="-3.542" text-anchor="middle" font-size="14" font-weight="600" font-family="Inter Tight, sans-serif" fill="#f3eef9">Information</text><text x="0" y="12.557999999999998" text-anchor="middle" font-size="14" font-weight="600" font-family="Inter Tight, sans-serif" fill="#f3eef9">Barriers</text></g><g class="node" data-id="map" transform="translate(1583.743600811702,665.1105294360681)"><rect class="pill" x="-84" y="-30" width="168" height="60" rx="30" fill="color-mix(in srgb, var(--c-map) 14%, #0e0a1a)" stroke="var(--c-map)" stroke-width="1.4" style="color:var(--c-map)"></rect><circle cx="73" cy="0" r="3.5" fill="var(--c-map)" stroke="var(--c-map)" stroke-width="1.2"></circle><text x="0" y="-3.542" text-anchor="middle" font-size="14" font-weight="600" font-family="Inter Tight, sans-serif" fill="#f3eef9">Data Map</text><text x="0" y="12.557999999999998" text-anchor="middle" font-size="14" font-weight="600" font-family="Inter Tight, sans-serif" fill="#f3eef9">&amp; Catalog</text></g><g class="node" data-id="map-scan" transform="translate(1780.0729341176946,533.2318561554087)"><rect class="pill" x="-66" y="-24" width="132" height="48" rx="24" fill="color-mix(in srgb, var(--c-map) 14%, #0e0a1a)" stroke="var(--c-map)" stroke-width="1" style="color:var(--c-map)"></rect><text x="0" y="-3.0359999999999996" text-anchor="middle" font-size="12" font-weight="500" font-family="Inter Tight, sans-serif" fill="#f3eef9">Scanning</text><text x="0" y="10.764" text-anchor="middle" font-size="12" font-weight="500" font-family="Inter Tight, sans-serif" fill="#f3eef9">&amp; Sources</text></g><g class="node" data-id="map-class" transform="translate(1797.0638185320295,604.0039831000702)"><rect class="pill" x="-66" y="-24" width="132" height="48" rx="24" fill="color-mix(in srgb, var(--c-map) 14%, #0e0a1a)" stroke="var(--c-map)" stroke-width="1" style="color:var(--c-map)"></rect><text x="0" y="3.864" text-anchor="middle" font-size="12" font-weight="500" font-family="Inter Tight, sans-serif" fill="#f3eef9">Classification</text></g><g class="node" data-id="map-cat" transform="translate(1805.36047020969,676.3126940303043)"><rect class="pill" x="-66" y="-24" width="132" height="48" rx="24" fill="color-mix(in srgb, var(--c-map) 14%, #0e0a1a)" stroke="var(--c-map)" stroke-width="1" style="color:var(--c-map)"></rect><text x="0" y="-3.0359999999999996" text-anchor="middle" font-size="12" font-weight="500" font-family="Inter Tight, sans-serif" fill="#f3eef9">Catalog &amp;</text><text x="0" y="10.764" text-anchor="middle" font-size="12" font-weight="500" font-family="Inter Tight, sans-serif" fill="#f3eef9">Glossary</text></g><g class="node" data-id="map-lin" transform="translate(1804.8408042875499,749.0939694573119)"><rect class="pill" x="-66" y="-24" width="132" height="48" rx="24" fill="color-mix(in srgb, var(--c-map) 14%, #0e0a1a)" stroke="var(--c-map)" stroke-width="1" style="color:var(--c-map)"></rect><text x="0" y="3.864" text-anchor="middle" font-size="12" font-weight="500" font-family="Inter Tight, sans-serif" fill="#f3eef9">Lineage</text></g><g class="node" data-id="priva" transform="translate(1560.3288724796048,846.2941932277171)"><rect class="pill" x="-84" y="-30" width="168" height="60" rx="30" fill="color-mix(in srgb, var(--c-priva) 14%, #0e0a1a)" stroke="var(--c-priva)" stroke-width="1.4" style="color:var(--c-priva)"></rect><circle cx="73" cy="0" r="3.5" fill="var(--c-priva)" stroke="var(--c-priva)" stroke-width="1.2"></circle><text x="0" y="4.507999999999999" text-anchor="middle" font-size="14" font-weight="600" font-family="Inter Tight, sans-serif" fill="#f3eef9">Priva (Privacy)</text></g><g class="node" data-id="priva-prm" transform="translate(1793.1091018195361,833.1742796851289)"><rect class="pill" x="-66" y="-24" width="132" height="48" rx="24" fill="color-mix(in srgb, var(--c-priva) 14%, #0e0a1a)" stroke="var(--c-priva)" stroke-width="1" style="color:var(--c-priva)"></rect><text x="0" y="-3.0359999999999996" text-anchor="middle" font-size="12" font-weight="500" font-family="Inter Tight, sans-serif" fill="#f3eef9">Privacy Risk</text><text x="0" y="10.764" text-anchor="middle" font-size="12" font-weight="500" font-family="Inter Tight, sans-serif" fill="#f3eef9">Management</text></g><g class="node" data-id="priva-srr" transform="translate(1765.3389589061244,926.111888404858)"><rect class="pill" x="-66" y="-24" width="132" height="48" rx="24" fill="color-mix(in srgb, var(--c-priva) 14%, #0e0a1a)" stroke="var(--c-priva)" stroke-width="1" style="color:var(--c-priva)"></rect><text x="0" y="-3.0359999999999996" text-anchor="middle" font-size="12" font-weight="500" font-family="Inter Tight, sans-serif" fill="#f3eef9">Subject Rights</text><text x="0" y="10.764" text-anchor="middle" font-size="12" font-weight="500" font-family="Inter Tight, sans-serif" fill="#f3eef9">Requests</text></g><g class="node" data-id="priva-assess" transform="translate(1722.956287287373,1013.3603216196149)"><rect class="pill" x="-66" y="-24" width="132" height="48" rx="24" fill="color-mix(in srgb, var(--c-priva) 14%, #0e0a1a)" stroke="var(--c-priva)" stroke-width="1" style="color:var(--c-priva)"></rect><text x="0" y="-3.0359999999999996" text-anchor="middle" font-size="12" font-weight="500" font-family="Inter Tight, sans-serif" fill="#f3eef9">Privacy</text><text x="0" y="10.764" text-anchor="middle" font-size="12" font-weight="500" font-family="Inter Tight, sans-serif" fill="#f3eef9">Assessments</text></g><g class="node" data-id="shared" transform="translate(1455.0676202784612,995.6121034490916)"><rect class="pill" x="-84" y="-30" width="168" height="60" rx="30" fill="color-mix(in srgb, var(--c-shared) 14%, #0e0a1a)" stroke="var(--c-shared)" stroke-width="1.4" style="color:var(--c-shared)"></rect><circle cx="73" cy="0" r="3.5" fill="var(--c-shared)" stroke="var(--c-shared)" stroke-width="1.2"></circle><text x="0" y="-3.542" text-anchor="middle" font-size="14" font-weight="600" font-family="Inter Tight, sans-serif" fill="#f3eef9">Shared</text><text x="0" y="12.557999999999998" text-anchor="middle" font-size="14" font-weight="600" font-family="Inter Tight, sans-serif" fill="#f3eef9">Services</text></g><g class="node" data-id="sh-cm" transform="translate(1667.068755725792,1092.6393463861068)"><rect class="pill" x="-66" y="-24" width="132" height="48" rx="24" fill="color-mix(in srgb, var(--c-shared) 14%, #0e0a1a)" stroke="var(--c-shared)" stroke-width="1" style="color:var(--c-shared)"></rect><text x="0" y="-3.0359999999999996" text-anchor="middle" font-size="12" font-weight="500" font-family="Inter Tight, sans-serif" fill="#f3eef9">Compliance</text><text x="0" y="10.764" text-anchor="middle" font-size="12" font-weight="500" font-family="Inter Tight, sans-serif" fill="#f3eef9">Manager</text></g><g class="node" data-id="sh-rbac" transform="translate(1599.1369817464238,1161.8770098070283)"><rect class="pill" x="-66" y="-24" width="132" height="48" rx="24" fill="color-mix(in srgb, var(--c-shared) 14%, #0e0a1a)" stroke="var(--c-shared)" stroke-width="1" style="color:var(--c-shared)"></rect><text x="0" y="-3.0359999999999996" text-anchor="middle" font-size="12" font-weight="500" font-family="Inter Tight, sans-serif" fill="#f3eef9">RBAC &amp;</text><text x="0" y="10.764" text-anchor="middle" font-size="12" font-weight="500" font-family="Inter Tight, sans-serif" fill="#f3eef9">Role Groups</text></g><g class="node" data-id="sh-trust" transform="translate(1520.9363584791695,1219.2637894046475)"><rect class="pill" x="-66" y="-24" width="132" height="48" rx="24" fill="color-mix(in srgb, var(--c-shared) 14%, #0e0a1a)" stroke="var(--c-shared)" stroke-width="1" style="color:var(--c-shared)"></rect><text x="0" y="-3.0359999999999996" text-anchor="middle" font-size="12" font-weight="500" font-family="Inter Tight, sans-serif" fill="#f3eef9">Trust</text><text x="0" y="10.764" text-anchor="middle" font-size="12" font-weight="500" font-family="Inter Tight, sans-serif" fill="#f3eef9">Center</text></g></svg>
+</div>
+
+<div id="legend">
+  <div class="legend-title">Solution branches</div>
+  <div class="legend-row"><span class="legend-dot" style="background:var(--c-mip);color:var(--c-mip)"></span>Information Protection (MIP)</div>
+  <div class="legend-row"><span class="legend-dot" style="background:var(--c-irm);color:var(--c-irm)"></span>Insider Risk Management</div>
+  <div class="legend-row"><span class="legend-dot" style="background:var(--c-dlp);color:var(--c-dlp)"></span>Data Loss Prevention</div>
+  <div class="legend-row"><span class="legend-dot" style="background:var(--c-dspm);color:var(--c-dspm)"></span>DSPM &amp; DSPM for AI</div>
+  <div class="legend-row"><span class="legend-dot" style="background:var(--c-life);color:var(--c-life)"></span>Data Lifecycle &amp; Records</div>
+  <div class="legend-row"><span class="legend-dot" style="background:var(--c-edisc);color:var(--c-edisc)"></span>eDiscovery &amp; Audit</div>
+  <div class="legend-row"><span class="legend-dot" style="background:var(--c-comm);color:var(--c-comm)"></span>Communication Compliance</div>
+  <div class="legend-row"><span class="legend-dot" style="background:var(--c-ib);color:var(--c-ib)"></span>Information Barriers</div>
+  <div class="legend-row"><span class="legend-dot" style="background:var(--c-map);color:var(--c-map)"></span>Data Map &amp; Catalog</div>
+  <div class="legend-row"><span class="legend-dot" style="background:var(--c-priva);color:var(--c-priva)"></span>Priva (Privacy)</div>
+  <div class="legend-row"><span class="legend-dot" style="background:var(--c-shared);color:var(--c-shared)"></span>Shared services</div>
+</div>
+
+<div id="controls">
+  <div class="ctl" id="zoom-in" title="Zoom in"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line><line x1="11" y1="8" x2="11" y2="14"></line><line x1="8" y1="11" x2="14" y2="11"></line></svg></div>
+  <div class="ctl" id="zoom-out" title="Zoom out"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line><line x1="8" y1="11" x2="14" y2="11"></line></svg></div>
+  <div class="ctl" id="zoom-fit" title="Fit to view"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 9V5a1 1 0 0 1 1-1h4M20 9V5a1 1 0 0 0-1-1h-4M4 15v4a1 1 0 0 0 1 1h4M20 15v4a1 1 0 0 1-1 1h-4"></path></svg></div>
+</div>
+
+<aside id="panel" class="open">
+  <div class="panel-head">
+    <div class="close-x" id="close-panel"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg></div>
+    <div class="panel-crumb" id="panel-crumb"><span>Microsoft Purview</span></div>
+    <h2 class="panel-title" id="panel-title" style="color: var(--c-ib);">Information Barriers</h2>
+    <div class="panel-tagline" id="panel-tagline">Enforced segmentation between user groups — they cannot communicate or share via M365. Originated in financial-services regulatory needs (research vs. trading); now used for M&amp;A, legal walls, internal investigations.</div>
+  </div>
+  <div class="panel-body" id="panel-body"><div class="panel-section"><h4>Key capabilities</h4><ul><li>Block/allow IB policies between segments</li><li>Enforcement: Teams (chat, meeting), Exchange (email), SharePoint/OD (share), Lookup</li><li>Segments defined by Entra attribute (Department, etc.)</li><li>Dynamic membership — moves users between segments automatically</li></ul></div><div class="panel-section"><h4>Licensing</h4><span class="tag lic">M365 E5 / E5 Compliance / Insider Risk add-on</span></div><div class="panel-section"><h4>Gotchas</h4><ul><li>Activation is tenant-wide and disruptive — pilot in a test tenant</li><li>IB and Conditional Access interact — model both together</li><li>Removing IB segments leaves orphaned references; plan decommission</li></ul></div><div class="panel-section"><h4>Tags</h4><span class="tag">IB</span><span class="tag">Ethical Wall</span><span class="tag">Segmentation</span></div><div class="panel-section"><h4>Sub-areas</h4><span class="tag" style="cursor:pointer;color:var(--c-ib);border-color:var(--c-ib);background:color-mix(in srgb, var(--c-ib) 12%, transparent)" data-jump="ib-seg">Segments</span><span class="tag" style="cursor:pointer;color:var(--c-ib);border-color:var(--c-ib);background:color-mix(in srgb, var(--c-ib) 12%, transparent)" data-jump="ib-pol">Policies</span><span class="tag" style="cursor:pointer;color:var(--c-ib);border-color:var(--c-ib);background:color-mix(in srgb, var(--c-ib) 12%, transparent)" data-jump="ib-enforce">Enforcement Surfaces</span></div></div>
+</aside>
+
+<script>
+/* =========================================================================
+   PURVIEW DATA MODEL
+   Every node has: id, name, color (inherited or set), optional info { desc,
+   features[], plans[], gotchas[], tags[] }, and optional children[].
+   The root contains the 10 solution branches.
+   ========================================================================= */
+
+const D = {
+  id: "root",
+  name: "Microsoft\nPurview",
+  color: "var(--c-root)",
+  info: {
+    desc:"Microsoft Purview is the unified data security, governance, and compliance platform spanning Microsoft 365, Azure, Fabric, multicloud, and third-party SaaS. It centers on the data — discovering, classifying, protecting, governing, and investigating it across its lifecycle.",
+    features:[
+      "Unified admin experience at purview.microsoft.com (compliance + governance merged)",
+      "Cross-solution signals: MIP labels feed DLP, IRM, DSPM, eDiscovery, and Records",
+      "Built-in AI: Security Copilot agents for triage, content review, and posture remediation",
+      "Multicloud reach: Azure, AWS, GCP, Fabric, Snowflake (via Data Map / DSPM)",
+      "Sentinel data lake integration for non-Microsoft sources (preview)"
+    ],
+    plans:["Microsoft 365 E3/E5","M365 E5 Compliance add-on","Microsoft Purview Pay-as-you-go (Azure subscription)"],
+    tags:["Data Security","Governance","Compliance","AI Security","Zero Trust — Data Pillar"]
+  },
+  children: [
+    /* ====================== MIP ====================== */
+    {
+      id:"mip", name:"Information\nProtection (MIP)", color:"var(--c-mip)",
+      info:{
+        desc:"The labeling, classification, and rights-management spine of Purview. Sensitivity labels travel with content across M365, endpoints, SaaS, and multicloud — driving downstream DLP, IRM, and DSPM decisions.",
+        features:[
+          "Sensitivity labels at item, meeting, container (sites/groups/Teams), and schematized-data scope",
+          "Encryption via Azure RMS — admin-defined, user-defined, DKE, or BYOK/CMK",
+          "Auto-labeling client-side (recommend) and service-side (in Exchange/SPO/OD)",
+          "Trainable classifiers and Exact Data Match (EDM) for org-specific patterns",
+          "Co-authoring on encrypted Office files (current channel required)"
+        ],
+        plans:["AIP P1 in M365 E3 — manual + client-side auto","M365 E5 / E5 Compliance — service-side auto + classifiers + EDM"],
+        gotchas:["Container labels never encrypt files — only file labels do","Service-side auto-labeling can't re-label already-encrypted content unless override is set","DKE breaks co-authoring, search, eDiscovery"],
+        tags:["MIP","Labels","Encryption","Classification","Zero Trust — Data"]
+      },
+      children:[
+        { id:"mip-labels", name:"Sensitivity Labels", color:"var(--c-mip)",
+          info:{ desc:"The core protection primitive. A label can encrypt content, mark it, control container behavior, and act as a DLP/IRM signal." },
+          children:[
+            { id:"mip-lab-scope", name:"Label Scopes", color:"var(--c-mip)",
+              info:{ desc:"A single label can carry distinct settings across four scopes — settings are independent per scope.",
+                features:["Items (files & emails) — encryption, marking, content-based auto-label","Meetings (Teams) — sensitivity-driven meeting controls (Teams Premium)","Groups & Sites (SPO/Teams/M365 Groups) — external sharing tier, privacy, unmanaged device access","Schematized data assets — SQL/Fabric column-level classification"],
+                gotchas:["Container labels don't encrypt files inside the container — only file labels do that"],
+                tags:["Scope","Container Label","Schematized"] } },
+            { id:"mip-lab-tax", name:"Taxonomy &\nSublabels", color:"var(--c-mip)",
+              info:{ desc:"Recommended 3–5 parent labels with sublabels for variations. Encrypt at sublabel level only — parent labels stay as grouping containers.",
+                features:["Reference taxonomy: Personal → Public → General → Confidential → Highly Confidential","Sublabels inherit parent visual markings (header/footer/watermark)","Priority order = sensitivity order; higher priority = more sensitive","Recommended: 5 labels max at root level for adoption"],
+                gotchas:["Never encrypt parent labels — breaks downgrade flexibility"],
+                tags:["Taxonomy","Sublabel","Priority"] } },
+            { id:"mip-lab-marking", name:"Visual Markings", color:"var(--c-mip)",
+              info:{ desc:"Headers, footers, watermarks applied automatically when a label is applied. Variable tokens supported.",
+                features:["Header / Footer / Watermark (diagonal text)","Variables: ${Item.Label}, ${Item.Name}, ${User.Name}, ${Date}, ${Item.Location}","Office apps render natively; PDF on export via M365 Apps","Email: external recipient-visible markings (e.g., '[Confidential]' subject prefix)"],
+                tags:["Watermark","Header","Footer"] } }
+          ]
+        },
+        { id:"mip-enc", name:"Encryption (RMS)", color:"var(--c-mip)",
+          info:{ desc:"Rights management options that travel with labeled content.",
+            features:["Admin-defined: rights baked into label (e.g., Owner=Finance group)","User-defined: 'Do Not Forward', 'Encrypt-Only', custom permissions","Double Key Encryption: customer-hosted second key (ITAR/EAR/sovereign)","BYOK / CMK: Microsoft holds, your key vault gates"],
+            plans:["Azure Rights Management included in M365 E3+","DKE/BYOK require AIP unified labeling client for DKE"] },
+          children:[
+            { id:"mip-enc-admin", name:"Admin-Defined\nPermissions", color:"var(--c-mip)",
+              info:{ desc:"Static rights set at label definition time — most predictable enforcement.",
+                features:["Co-Owner / Co-Author / Reviewer / Viewer / Custom","Per-user, per-group, all-users-in-org assignments","Offline content access window: 1, 7, 30, 90 days or unlimited","Content expiration: never / specific date / N days after labeling"],
+                tags:["Static rights","Co-author"] } },
+            { id:"mip-enc-user", name:"User-Defined\nPermissions", color:"var(--c-mip)",
+              info:{ desc:"User chooses recipients at apply time — flexible but DLP-opaque after encryption.",
+                features:["Do Not Forward — email only","Encrypt-Only — decrypt rights only, no use restrictions","User-defined permissions (Word/Excel/PPT) via AIP dialog"],
+                gotchas:["DLP cannot inspect content after user-defined encryption is applied"],
+                tags:["Do Not Forward","Encrypt-Only"] } },
+            { id:"mip-enc-dke", name:"Double Key\nEncryption (DKE)", color:"var(--c-mip)",
+              info:{ desc:"Two keys required to decrypt: Microsoft + customer-hosted. Maximum sovereignty, biggest tradeoffs.",
+                features:["Customer key hosted via DKE service (Azure App Service or on-prem)","AIP unified labeling client required (built-in labeling does NOT support DKE)","Air-gapped legal/regulatory data, ITAR/EAR/sovereign"],
+                gotchas:["NO co-authoring, NO eDiscovery, NO search on DKE content","Cannot be combined with auto-labeling"],
+                tags:["DKE","Sovereignty","ITAR"] } },
+            { id:"mip-enc-byok", name:"BYOK / CMK", color:"var(--c-mip)",
+              info:{ desc:"You hold the tenant root key in Azure Key Vault; Microsoft calls it to wrap/unwrap.",
+                features:["Set-AipServiceKeyProperties / Use-AipServiceKeyVaultKey","Premium Key Vault HSM (FIPS 140-2 L2)","Key revocation = immediate access loss to all protected content","Not the same as DKE — single key path with customer custody"],
+                tags:["BYOK","Key Vault","HSM"] } }
+          ]
+        },
+        { id:"mip-auto", name:"Auto-Labeling", color:"var(--c-mip)",
+          info:{ desc:"Automated labeling — recommended or enforced — based on content, context, or pre-existing labels." },
+          children:[
+            { id:"mip-auto-client", name:"Client-Side\n(Recommended)", color:"var(--c-mip)",
+              info:{ desc:"Runs in M365 Apps — recommends or auto-applies as users author content.",
+                features:["Office add-in or built-in labeling in Word/Excel/PPT/Outlook","Recommendation bar with user override (default) or silent apply","Sensitive Info Type + Trainable Classifier triggers"],
+                plans:["AIP P1 / M365 E3"],
+                tags:["Client-side","Recommendation"] } },
+            { id:"mip-auto-server", name:"Service-Side\nAuto-Label", color:"var(--c-mip)",
+              info:{ desc:"Runs in Exchange Online / SharePoint / OneDrive — labels content at rest and in transit without user interaction.",
+                features:["Simulation mode → review matches → enforce","Can override lower user-applied labels (configurable)","Labels content created before policy existed (backfill)","SharePoint: up to 25M items per policy"],
+                plans:["AIP P2 / M365 E5 Compliance"],
+                gotchas:["Cannot re-label already-encrypted content unless 'override' is configured","Simulation needs 48–72h of telemetry before tuning"],
+                tags:["Service-side","Simulation","Backfill"] } }
+          ]
+        },
+        { id:"mip-sit", name:"Sensitive Info\nTypes (SITs)", color:"var(--c-mip)",
+          info:{ desc:"Detection patterns that drive labeling, DLP, and DSPM. Built-in, custom regex, EDM, and document fingerprints." },
+          children:[
+            { id:"mip-sit-built", name:"Built-in SITs", color:"var(--c-mip)",
+              info:{ desc:"300+ pre-built patterns for global PII/PCI/HIPAA: SSN, credit card, IBAN, passport, etc.",
+                features:["Confidence levels: Low / Medium / High","Use High for enforcement, Medium for tip/audit","Pattern proximity matching: keywords near pattern boost confidence"],
+                tags:["Built-in","PII","PCI"] } },
+            { id:"mip-sit-custom", name:"Custom SITs", color:"var(--c-mip)",
+              info:{ desc:"Org-specific regex + keyword + confidence patterns.",
+                features:["Primary element (regex) + supporting keywords/dictionaries","Test pane: paste sample text and watch matches in real time","Element grouping for multi-part identifiers (e.g., 'AB-12345-XY')"],
+                tags:["Regex","Keywords"] } },
+            { id:"mip-sit-edm", name:"Exact Data\nMatch (EDM)", color:"var(--c-mip)",
+              info:{ desc:"Hash-and-match against your actual sensitive dataset — eliminates false positives.",
+                features:["Schema: primary (high-cardinality lookup field) + secondary (corroborating) — up to 10 fields","EdmUploadAgent /CreateHash + /UploadHash, schedule weekly","Up to 100M rows per data store","Confidence: secondary fields raise confidence band"],
+                plans:["M365 E5 Compliance"],
+                gotchas:["Hash file expires after 90 days — automate refresh","First-match latency: ~5 min after upload"],
+                tags:["EDM","Hashing","Exact match"] } },
+            { id:"mip-sit-fp", name:"Document\nFingerprints", color:"var(--c-mip)",
+              info:{ desc:"Structural match on form templates — patent applications, contracts, HR forms.",
+                features:["Upload reference document → service extracts structural fingerprint","Matches partial documents derived from template","Best for: standardized forms with stable layout"],
+                tags:["Fingerprint","Template"] } },
+            { id:"mip-sit-tc", name:"Trainable\nClassifiers", color:"var(--c-mip)",
+              info:{ desc:"ML models trained on document content categories.",
+                features:["Pre-trained: source code, financial, legal, harassment, threat, profanity, resumes","Custom: 50–500 positive + 200 negative samples minimum","F1 ≥ 0.7 target before production use","Feedback loop via Content Explorer 'Not a match'"],
+                plans:["M365 E5 Compliance"],
+                tags:["ML","Classifier"] } }
+          ]
+        },
+        { id:"mip-policy", name:"Label Policies", color:"var(--c-mip)",
+          info:{ desc:"Publish labels to user populations with enforcement settings." },
+          children:[
+            { id:"mip-pol-default", name:"Default &\nMandatory", color:"var(--c-mip)",
+              info:{ desc:"Force users to label new content.",
+                features:["Default label applied to all unlabeled new content (recommend: lowest tier)","Mandatory labeling — block save/send until labeled","Separate Outlook default (recommend: None or Public for external hygiene)"],
+                tags:["Default","Mandatory"] } },
+            { id:"mip-pol-justify", name:"Justify\nDowngrade", color:"var(--c-mip)",
+              info:{ desc:"Audit trail when a user removes or lowers a label.",
+                features:["User must enter free-text justification","Logged to Audit + Activity Explorer","Always enable in production"],
+                tags:["Justification","Audit"] } },
+            { id:"mip-pol-scope", name:"Scope &\nTargeting", color:"var(--c-mip)",
+              info:{ desc:"Assign label policies to user groups; priority controls conflict resolution.",
+                features:["User/group/dynamic group targeting","Priority order — higher priority policy wins on overlap","Custom help URL to internal classification guide"],
+                tags:["Scope","Priority","Help URL"] } }
+          ]
+        },
+        { id:"mip-explorer", name:"Activity &\nContent Explorer", color:"var(--c-mip)",
+          info:{ desc:"The 'where is my data' and 'who's doing what to it' lens.",
+            features:["Activity Explorer: label applied/changed/removed events across workloads","Content Explorer: inventory of labeled content (requires elevated role)","Filter by user, app, location, label, classifier","Audit retention: 90d standard / 1 yr / 10 yr Premium"],
+            plans:["Activity Explorer in E5 Compliance","Content Explorer requires Content Explorer List/Content Viewer role"],
+            tags:["Activity Explorer","Content Explorer","Audit"] }
+        },
+        { id:"mip-coauth", name:"Co-Authoring on\nEncrypted Files", color:"var(--c-mip)",
+          info:{ desc:"Tenant-level toggle: enables real-time co-edit of MIP-encrypted Office docs in SPO/OD.",
+            features:["Tenant-wide opt-in: Settings → Sensitivity labels → Enable co-authoring","All editors require M365 Apps current channel + rights to the file","Auto-save required; offline edits → conflict on reconnect","Audit logging unchanged"],
+            gotchas:["AIP Add-in clients break co-authoring — must use built-in labeling","No co-authoring on DKE-protected content"],
+            tags:["Co-author","Tenant setting"] }
+        }
+      ]
+    },
+
+    /* ====================== IRM ====================== */
+    {
+      id:"irm", name:"Insider Risk\nManagement (IRM)", color:"var(--c-irm)",
+      info:{
+        desc:"Signal correlation and case management for insider threats. IRM does NOT block in real time — it scores users, surfaces alerts, builds cases, and feeds Adaptive Protection (which DLP enforces).",
+        features:[
+          "Policy templates: data theft, data leaks, security violations, priority users, healthcare, etc.",
+          "Multi-source signal ingestion: M365, MDE, HR, badging, third-party",
+          "Pseudonymization by default — only Investigator role de-anonymizes",
+          "Adaptive Protection: dynamic risk levels (Minor / Moderate / Elevated) drive DLP tightening",
+          "Case escalation to eDiscovery Premium with legal hold"
+        ],
+        plans:["M365 E5 Compliance (or add-on to E3/E5)","Audit must be enabled tenant-wide","HR connector for departing-employee templates"],
+        gotchas:["Indicator latency 24–48h on most signals — IRM is NOT real-time","Test mode generates alerts without surfacing them — easy to forget to switch to Active","Without HR connector, departing-employee templates produce zero alerts"],
+        tags:["IRM","Insider Risk","Adaptive Protection","Case Management"]
+      },
+      children:[
+        { id:"irm-pol", name:"Policy\nTemplates", color:"var(--c-irm)",
+          info:{ desc:"Pre-built templates targeting specific risk patterns. Start narrow, expand once tuned." },
+          children:[
+            { id:"irm-pol-dt", name:"Data Theft by\nDeparting Employees", color:"var(--c-irm)",
+              info:{ desc:"Highest signal-to-noise template. Triggers on exfil patterns relative to resignation/termination date.",
+                features:["Detection window: configurable around resignation date (typical: -30d to +30d)","Indicators: cloud upload, USB copy, print spike, email-to-personal","Requires HR connector for departure dates"],
+                plans:["E5 Compliance + HR connector"],
+                gotchas:["Without HR connector → zero alerts"],
+                tags:["Departing","HR Connector"] } },
+            { id:"irm-pol-leak", name:"Data Leaks", color:"var(--c-irm)",
+              info:{ desc:"Broadest template — exfiltration patterns without HR context. Best for initial rollout.",
+                features:["Threshold-based: file download, email attachment, cloud upload","Can scope to high-risk content (sensitivity labels, SITs)","Sequence indicators: access → download → exfil chain"],
+                tags:["Data Leaks","Baseline policy"] } },
+            { id:"irm-pol-prio", name:"Priority Users\nData Leaks", color:"var(--c-irm)",
+              info:{ desc:"Focuses on VIPs, executives, privileged identities — highest fidelity.",
+                features:["Curated Priority User Group required (Settings → Priority user groups)","Lower thresholds since target population is curated","Often pairs with PAM/PIM signals via Defender XDR"],
+                plans:["E5 Compliance"],
+                tags:["Priority Users","Executive"] } },
+            { id:"irm-pol-secviol", name:"Security\nViolations", color:"var(--c-irm)",
+              info:{ desc:"MDE alert-driven — risky behavior surfaced via Defender for Endpoint.",
+                features:["Indicators: malware execution, defense evasion, policy bypass","Requires MDE integration toggle in IRM Settings","Often pairs with departing-employee template for amplified risk"],
+                plans:["E5 Compliance + MDE P2"],
+                tags:["MDE","Security Violation"] } },
+            { id:"irm-pol-risky", name:"Risky Browser\nUsage", color:"var(--c-irm)",
+              info:{ desc:"Detects browsing to risky/inappropriate sites via MDE Network Protection.",
+                features:["Categories: adult, gambling, hate, weapons, malware, etc.","Requires MDE Network Protection enabled in block/audit mode","Tunable per category"],
+                plans:["E5 Compliance + MDE P2"],
+                tags:["Browsing","Network Protection"] } },
+            { id:"irm-pol-health", name:"Patient Data\nMisuse (Healthcare)", color:"var(--c-irm)",
+              info:{ desc:"EHR access correlation — Epic, Cerner, custom EMR via custom connector.",
+                features:["VIP patient lookup detection","After-hours access patterns","Cross-correlate with badging for physical+digital",
+                "Requires custom HR + EMR connector"],
+                plans:["E5 Compliance + Healthcare add-on"],
+                tags:["Healthcare","EHR","HIPAA"] } },
+            { id:"irm-pol-phys", name:"Physical Access\nAnomalies", color:"var(--c-irm)",
+              info:{ desc:"Badge-swipe correlation with digital activity.",
+                features:["Custom badging connector via Azure Function","'Badged out but logged in' pattern","After-hours digital access without physical presence"],
+                tags:["Badging","Physical"] } }
+          ]
+        },
+        { id:"irm-conn", name:"Connectors\n(Signal Ingestion)", color:"var(--c-irm)",
+          info:{ desc:"External signal sources that enrich IRM scoring." },
+          children:[
+            { id:"irm-conn-hr", name:"HR Connector", color:"var(--c-irm)",
+              info:{ desc:"The critical connector. Without it, departure-triggered detection is impossible.",
+                features:["Signals: resignation date, termination date, PIP, level changes","Workday/SuccessFactors via Azure Logic App relay","Generic CSV upload via Azure AD app + connector wizard","CSV schema: EmailAddress, ResignationSubmittedDate, LastWorkingDate, HRComment"],
+                gotchas:["Direct Workday push not supported — Logic App relay is the documented pattern","Connector health: Compliance portal → Data connectors"],
+                tags:["HR","Workday","SuccessFactors","CSV"] } },
+            { id:"irm-conn-badge", name:"Physical\nBadging Connector", color:"var(--c-irm)",
+              info:{ desc:"Custom connector for physical access events.",
+                features:["JSON-based event push","Use cases: after-hours access, badged-out-but-active, tailgating","Pairs with healthcare/financial-services policies"],
+                tags:["Badging","Custom Connector"] } },
+            { id:"irm-conn-mde", name:"MDE\nIntegration", color:"var(--c-irm)",
+              info:{ desc:"Surfaces Defender for Endpoint alerts as IRM indicators.",
+                features:["Toggle in IRM Settings → MDE integration","Required for: security violation, risky browsing templates","Alert severity maps to indicator weight"],
+                plans:["MDE P2 + E5 Compliance"],
+                tags:["MDE","XDR"] } },
+            { id:"irm-conn-cc", name:"Communication\nCompliance Link", color:"var(--c-irm)",
+              info:{ desc:"Ingests Communication Compliance policy matches as risk signals.",
+                features:["Linked via IRM Settings","Indicator: 'matched CC policy: harassment / threat / etc.'","Powerful for harassment / threat → exfil correlation"],
+                tags:["CC integration"] } }
+          ]
+        },
+        { id:"irm-ind", name:"Indicators &\nThresholds", color:"var(--c-irm)",
+          info:{ desc:"The signals that drive IRM scoring. Tune carefully — defaults are conservative." },
+          children:[
+            { id:"irm-ind-office", name:"Office\nIndicators", color:"var(--c-irm)",
+              info:{ desc:"SharePoint, OneDrive, Teams, Outlook activity.",
+                features:["SharePoint mass download","Email with attachment to external/personal","Teams file share","Sensitivity label downgrade"],
+                tags:["SharePoint","Teams","Email"] } },
+            { id:"irm-ind-exfil", name:"Exfiltration\nIndicators", color:"var(--c-irm)",
+              info:{ desc:"Endpoint-side movement.",
+                features:["USB removable media copy","Cloud upload to unallowed domains","Print spike","Copy to network share","Copy to clipboard (limited)"],
+                plans:["MDE onboarding for endpoint indicators"],
+                tags:["USB","Print","Cloud upload"] } },
+            { id:"irm-ind-seq", name:"Sequence\nIndicators", color:"var(--c-irm)",
+              info:{ desc:"Multi-step exfiltration patterns — dramatically higher precision than single events.",
+                features:["Example: SPO access → mass download → USB copy within 48h","Built-in sequences: 'collect → exfil' patterns","Custom sequences via policy editor"],
+                tags:["Sequence","Multi-stage"] } },
+            { id:"irm-ind-cum", name:"Cumulative\nExfiltration", color:"var(--c-irm)",
+              info:{ desc:"'Boil-the-frog' pattern — small daily exfil that aggregates to risk over time.",
+                features:["Configurable aggregation window: 7/14/30 days","Threshold per indicator type","Especially valuable for slow, deliberate insiders"],
+                tags:["Cumulative","Slow burn"] } },
+            { id:"irm-ind-custom", name:"Custom\nIndicators", color:"var(--c-irm)",
+              info:{ desc:"Define your own event sources via HR connector custom events.",
+                features:["Push arbitrary 'event' rows via HR connector","Useful for: SOC ticket creation, badge events, custom HR signals","Tunable thresholds and time windows"],
+                tags:["Custom","Connector"] } },
+            { id:"irm-ind-tune", name:"Threshold\nTuning", color:"var(--c-irm)",
+              info:{ desc:"Use Analytics to baseline normal behavior before setting thresholds.",
+                features:["Analytics card: 90th percentile activity for each indicator","Adjust per population — power users (data analysts) need higher baselines","Re-tune quarterly as workforce patterns shift"],
+                gotchas:["Stock thresholds drown SOC in alerts in larger orgs"],
+                tags:["Analytics","Baseline"] } }
+          ]
+        },
+        { id:"irm-ap", name:"Adaptive\nProtection", color:"var(--c-irm)",
+          info:{ desc:"The IRM → DLP bridge. Risk levels published by IRM become real-time DLP conditions.",
+            features:[
+              "Three levels: Minor / Moderate / Elevated",
+              "Risk level visible to DLP via 'Insider risk level is' condition",
+              "Auto-expiration: 5 / 10 / 20 days after last triggering activity",
+              "Multiple policies — highest active level wins per user",
+              "Dashboard: Adaptive Protection blade in Purview portal"
+            ],
+            plans:["M365 E5 Compliance"],
+            gotchas:["IRM policy must have Adaptive Protection enabled per-policy","DLP must be configured to consume the condition — IRM alone does nothing real-time"],
+            tags:["Adaptive Protection","Risk Level","DLP Bridge"]
+          },
+          children:[
+            { id:"irm-ap-minor", name:"Minor", color:"var(--c-irm)",
+              info:{ desc:"Early indicators, low confidence. Often: audit-only DLP tightening.",
+                features:["Typical DLP response: enhanced policy tip, additional logging","Single-indicator hits at low threshold","Auto-expires fastest (5d default)"],
+                tags:["Minor","Audit"] } },
+            { id:"irm-ap-mod", name:"Moderate", color:"var(--c-irm)",
+              info:{ desc:"Confirmed risky behavior pattern. Restrict-with-override range.",
+                features:["DLP response: block-with-override for sensitive uploads, USB","Justification audit trail captured","Pairs with elevated SOC triage SLA"],
+                tags:["Moderate","Restrict"] } },
+            { id:"irm-ap-elev", name:"Elevated", color:"var(--c-irm)",
+              info:{ desc:"High-confidence exfil attempt or active case. Hard block range.",
+                features:["DLP response: hard block on cloud upload, USB, print of labeled content","Case typically already created","Auto-resolves on case closure or after configurable hold"],
+                gotchas:["Don't auto-suspend the account — work via DLP + access reviews; preserves investigation surface"],
+                tags:["Elevated","Block"] } }
+          ]
+        },
+        { id:"irm-alert", name:"Alerts & Triage", color:"var(--c-irm)",
+          info:{ desc:"Alert queue, severity, and triage workflow." },
+          children:[
+            { id:"irm-alert-sev", name:"Severity", color:"var(--c-irm)",
+              info:{ desc:"Drives queue priority and notification urgency.",
+                features:["High — sequence trigger or multi-indicator above threshold","Medium — single indicator above threshold","Low — approaching threshold (early warning)"],
+                tags:["Severity","Queue"] } },
+            { id:"irm-alert-state", name:"Triage\nStates", color:"var(--c-irm)",
+              info:{ desc:"Standardized states for alert handling.",
+                features:["Needs review (new)","Confirmed (needs investigation)","Resolved – Benign","Resolved – Policy violation (no case)","Escalated to case (formal investigation)"],
+                tags:["Triage","State"] } },
+            { id:"irm-alert-sla", name:"Recommended\nSLA", color:"var(--c-irm)",
+              info:{ desc:"Coverage targets for analyst staffing.",
+                features:["High — 24 hours","Medium — 72 hours","Low — weekly batch review","Minimum 2 analysts + a manager for alert continuity"],
+                tags:["SLA","Staffing"] } }
+          ]
+        },
+        { id:"irm-case", name:"Case Investigation", color:"var(--c-irm)",
+          info:{ desc:"The investigation workspace once an alert escalates to a formal case.",
+            features:[
+              "Activity timeline: chronological cross-source view",
+              "File activity: specific files accessed/copied/uploaded",
+              "Sequence view: multi-step exfil patterns",
+              "Communication review (if CC linked)",
+              "Direct eDiscovery escalation with custodian preservation",
+              "Notice templates for HR/Legal handoff"
+            ],
+            tags:["Case","Evidence","Timeline"]
+          },
+          children:[
+            { id:"irm-case-edisc", name:"eDiscovery\nEscalation", color:"var(--c-irm)",
+              info:{ desc:"One-click escalation creates eDiscovery Premium case with user as custodian.",
+                features:["Auto-applies legal hold to mailbox + OneDrive","Preserves Teams chat (if enabled tenant-wide)","Investigator can search full custodian content","Audit trail of escalation linked to source case"],
+                plans:["eDiscovery Premium / E5 Compliance"],
+                tags:["eDiscovery","Legal hold"] } },
+            { id:"irm-case-siem", name:"SIEM/SOAR\nExport", color:"var(--c-irm)",
+              info:{ desc:"Surface IRM alerts in your SOC tooling.",
+                features:["M365 Defender connector → Sentinel: alerts in unified incident view","Direct: Microsoft Compliance Management connector","Schema table: MicrosoftPurviewInsiderRiskManagement","Pairs with Sentinel automation for HR ticket creation"],
+                tags:["Sentinel","SIEM"] } }
+          ]
+        },
+        { id:"irm-priv", name:"Privacy &\nRBAC", color:"var(--c-irm)",
+          info:{ desc:"IRM is designed privacy-first — usernames are pseudonymized by default.",
+            features:[
+              "Pseudonymization on by default — only Investigator role de-anonymizes",
+              "Role separation enables legal/HR oversight without raw identity exposure",
+              "Roles: IRM (full), Analysts (triage), Investigators (de-anonymize), Viewers (read), Admins (settings only)",
+              "Tenant setting: Allow/disallow anonymization toggle"
+            ],
+            gotchas:["Default 'IRM Admins' role does NOT see alerts — common surprise","Without proper RBAC, investigators cannot work cases"],
+            tags:["RBAC","Privacy","Pseudonymization"]
+          }
+        }
+      ]
+    },
+
+    /* ====================== DLP ====================== */
+    {
+      id:"dlp", name:"Data Loss\nPrevention (DLP)", color:"var(--c-dlp)",
+      info:{
+        desc:"The enforcement layer of Purview. DLP policies inspect content across Exchange, SPO, OD, Teams, endpoints, MCAS-connected apps, on-prem, and Fabric — and take action when sensitive content matches.",
+        features:[
+          "Workloads: Exchange, SPO, OD, Teams, Endpoint (MDE), Defender for Cloud Apps, On-premises (AIP Scanner), Fabric/Power BI",
+          "Conditions: SITs, label match, recipient, sharing scope, insider risk level (Adaptive)",
+          "Actions: notify/tip → block-with-override → block → encrypt → quarantine",
+          "Policy tips: in-app education before enforcement",
+          "Aggregation: time-window alert thresholding to reduce noise"
+        ],
+        plans:["E3 — basic DLP for Exchange/SPO/OD","E5 / E5 Compliance — Teams DLP, Endpoint DLP, Fabric DLP, Adaptive Protection condition"],
+        gotchas:["Endpoint DLP requires MDE onboarding + separate DLP toggle in MDE","BYOD endpoints only support audit mode — block requires AAD-joined or Intune-enrolled","First-matching rule wins within a policy — order rules carefully"],
+        tags:["DLP","Enforcement","Policy"]
+      },
+      children:[
+        { id:"dlp-locs", name:"Locations\n(Workloads)", color:"var(--c-dlp)",
+          info:{ desc:"Where DLP policies inspect content." },
+          children:[
+            { id:"dlp-loc-ex", name:"Exchange\nOnline", color:"var(--c-dlp)",
+              info:{ desc:"Email body, attachments, headers.",
+                features:["Inspects: To/CC/BCC, subject, body, attachments (Office, PDF, ZIP)","Actions: block send, block with override, encrypt (RMS), modify subject, quarantine","Policy tips render in Outlook Win/Mac/Web/Mobile"],
+                tags:["Exchange","Email"] } },
+            { id:"dlp-loc-spo", name:"SharePoint\nOnline", color:"var(--c-dlp)",
+              info:{ desc:"Files in SPO sites — at rest and in transit.",
+                features:["Inspect on save, modify, share","Actions: block external access, remove sharing link, notify owner","Document property conditions: ContentType, custom columns"],
+                tags:["SharePoint","Sharing"] } },
+            { id:"dlp-loc-od", name:"OneDrive for\nBusiness", color:"var(--c-dlp)",
+              info:{ desc:"User OneDrive accounts.",
+                features:["Same engine as SPO (it's SharePoint underneath)","'Files shared externally' is the most-used trigger","Common pattern: Highly Confidential + external share → block + alert owner"],
+                tags:["OneDrive"] } },
+            { id:"dlp-loc-teams", name:"Microsoft Teams", color:"var(--c-dlp)",
+              info:{ desc:"Teams chat and channel messages.",
+                features:["Inspects: chat text, channel posts, file shares in chat (via SPO)","Actions: block message, redact (sender + recipient see different views), policy tip","E5/E5 Compliance required"],
+                plans:["M365 E5 / E5 Compliance"],
+                gotchas:["External Teams chat (federated) — DLP only enforces on internal side"],
+                tags:["Teams","Chat"] } },
+            { id:"dlp-loc-ep", name:"Endpoint DLP\n(via MDE)", color:"var(--c-dlp)",
+              info:{ desc:"Device-level DLP — copy to USB, clipboard, print, browser upload, app access.",
+                features:["Activity types: cloud upload (browser), USB removable media, network share, print, clipboard, unallowed app, app access","App groups: 'Sensitive service domains' (URLs), unallowed browsers","Business justification on override — customizable codes","Supported: Win10+, macOS, Linux (preview)"],
+                plans:["E5 / E5 Compliance + MDE onboarding"],
+                gotchas:["MDE onboard + DLP toggle in MDE settings — both required","BYOD = audit only; block requires Entra-joined or Intune-enrolled","VPN bypass not supported — DLP fires regardless"],
+                tags:["Endpoint DLP","MDE","USB","Print"] } },
+            { id:"dlp-loc-mcas", name:"Defender for\nCloud Apps (CASB)", color:"var(--c-dlp)",
+              info:{ desc:"DLP on third-party SaaS via MCAS connectors.",
+                features:["Inspects content in Box, Dropbox, Salesforce, ServiceNow, Google Workspace, etc.","File policies in MCAS reference Purview DLP rules","Quarantine to admin folder + notify"],
+                plans:["Defender for Cloud Apps + E5 Compliance"],
+                tags:["MCAS","SaaS","CASB"] } },
+            { id:"dlp-loc-onprem", name:"On-Premises\nRepositories", color:"var(--c-dlp)",
+              info:{ desc:"File shares and on-prem SharePoint via AIP Scanner.",
+                features:["AIP Unified Labeling Scanner — Windows service","Scans SMB shares + on-prem SharePoint","Apply MIP labels at rest; DLP policy enforcement via container-level controls"],
+                plans:["AIP P2 / E5 Compliance"],
+                tags:["AIP Scanner","File shares"] } },
+            { id:"dlp-loc-fabric", name:"Fabric &\nPower BI", color:"var(--c-dlp)",
+              info:{ desc:"DLP on Microsoft Fabric semantic models, reports, and lakehouses.",
+                features:["Policy targets: workspaces, items","Label-based and SIT-based detection","Actions: restrict access, notify, alert"],
+                plans:["Fabric workspace + E5 Compliance"],
+                tags:["Fabric","Power BI"] } }
+          ]
+        },
+        { id:"dlp-cond", name:"Conditions", color:"var(--c-dlp)",
+          info:{ desc:"What DLP looks for." },
+          children:[
+            { id:"dlp-cond-sit", name:"Content\nContains SIT", color:"var(--c-dlp)",
+              info:{ desc:"The core detection condition.",
+                features:["Choose SIT(s), instance count (min/max), confidence threshold","High confidence for enforcement; Medium for audit/tip","Multi-SIT AND/OR logic for high-precision PII detection"],
+                tags:["SIT","Instance count"] } },
+            { id:"dlp-cond-label", name:"Sensitivity\nLabel Applied", color:"var(--c-dlp)",
+              info:{ desc:"Strongest defense-in-depth pattern — trigger DLP off label state.",
+                features:["E.g., Highly Confidential + shared externally → block","Doesn't require content inspection — works on encrypted files","Pairs perfectly with auto-labeling"],
+                tags:["Label","Defense-in-depth"] } },
+            { id:"dlp-cond-share", name:"Content\nIs Shared", color:"var(--c-dlp)",
+              info:{ desc:"Sharing scope condition.",
+                features:["'With people outside my organization' — external sharing trigger","'With people inside my organization' — useful for HR/finance oversharing","Combined with label or SIT for precision"],
+                tags:["Sharing","External"] } },
+            { id:"dlp-cond-recip", name:"Recipient\nDomain / Group", color:"var(--c-dlp)",
+              info:{ desc:"Filter by who's receiving the content.",
+                features:["Recipient domain is — restrict sensitive data to specific partners","Recipient is member of — target specific DLs (HR-only sends)","Combine with negation: NOT recipient in allowed partners → block"],
+                tags:["Recipient","Domain"] } },
+            { id:"dlp-cond-irm", name:"Insider Risk\nLevel (Adaptive)", color:"var(--c-dlp)",
+              info:{ desc:"The Adaptive Protection bridge condition — DLP tightens dynamically per user risk.",
+                features:["Levels: Minor / Moderate / Elevated","Single policy can have escalating actions per level","Requires Adaptive Protection enabled in source IRM policy"],
+                plans:["E5 Compliance"],
+                tags:["Adaptive","Risk-based"] } }
+          ]
+        },
+        { id:"dlp-act", name:"Actions", color:"var(--c-dlp)",
+          info:{ desc:"What DLP does when a rule matches." },
+          children:[
+            { id:"dlp-act-audit", name:"Audit Only", color:"var(--c-dlp)",
+              info:{ desc:"Telemetry-only mode for tuning and analytics.",
+                features:["Always launch new policies in audit","Activity Explorer + DLP Alert dashboard for review","No user impact — zero adoption friction"],
+                tags:["Audit","Baseline"] } },
+            { id:"dlp-act-tip", name:"Policy Tip", color:"var(--c-dlp)",
+              info:{ desc:"In-app education without blocking.",
+                features:["Customize message + 'Learn more' URL","Render in Outlook, OneDrive, Office apps","Click-through telemetry for adoption tracking"],
+                tags:["Tip","Education"] } },
+            { id:"dlp-act-block-over", name:"Block with\nOverride", color:"var(--c-dlp)",
+              info:{ desc:"Block by default; user can override with business justification.",
+                features:["Justification text logged to audit","Customizable justification codes (e.g., 'Customer commitment', 'Approved partner')","DLP report: override rate per policy/user — anti-abuse signal"],
+                tags:["Block-with-override","Justification"] } },
+            { id:"dlp-act-block", name:"Block", color:"var(--c-dlp)",
+              info:{ desc:"Hard block — no override.",
+                features:["Reserve for Highly Confidential or regulated PII","Combine with admin notification","User receives policy tip explaining block"],
+                gotchas:["Skip-to-block deployment = user revolt; always ramp from tip → block-with-override → block"],
+                tags:["Hard block"] } },
+            { id:"dlp-act-encrypt", name:"Encrypt\n(RMS)", color:"var(--c-dlp)",
+              info:{ desc:"Auto-apply rights protection on send/save.",
+                features:["Exchange: apply RMS template (Do Not Forward, custom)","Useful for outbound regulated data → external trusted partners","Pairs with auto-labeling for label-driven encryption"],
+                tags:["Encrypt","RMS"] } },
+            { id:"dlp-act-quar", name:"Quarantine", color:"var(--c-dlp)",
+              info:{ desc:"Hold for admin review.",
+                features:["Exchange quarantine — admin releases or deletes","SharePoint: move to admin-only library","Useful for high-severity matches needing eyes-on-glass"],
+                tags:["Quarantine"] } }
+          ]
+        },
+        { id:"dlp-prio", name:"Priority &\nLayering", color:"var(--c-dlp)",
+          info:{ desc:"How multiple policies interact.",
+            features:[
+              "Policies evaluated by priority (0 = highest)",
+              "First-matching rule within a policy wins for its actions",
+              "Multiple policy hits: all matching policies fire; most restrictive action from each wins",
+              "Recommended pattern: narrow high-severity policies at top priority, broad low-severity at bottom"
+            ],
+            gotchas:["Rule order inside a policy matters — first match stops further rule eval"],
+            tags:["Priority","Layering","Order"]
+          }
+        }
+      ]
+    },
+
+    /* ====================== DSPM ====================== */
+    {
+      id:"dspm", name:"DSPM &\nDSPM for AI", color:"var(--c-dspm)",
+      info:{
+        desc:"Data Security Posture Management — Purview's outcome-oriented dashboard that unifies signals from MIP, DLP, IRM, and AI-app activity into prioritized risk views and one-click policies. The new unified DSPM experience (Ignite 2025) merges DSPM + DSPM for AI with Security Copilot agents and third-party signals.",
+        features:[
+          "Unified posture view across human + agentic data activity",
+          "One-click policies bootstrap MIP/DLP/IRM from recommended templates",
+          "Security Copilot agents for triage and posture remediation",
+          "Third-party signals: BigID, Cyera, OneTrust, Varonis",
+          "Sentinel data lake integration for non-Microsoft sources (preview): GCP, Snowflake",
+          "Data Security Investigation (DSI) launch directly from posture findings"
+        ],
+        plans:["E5 / E5 Compliance for full DSPM","DSPM for AI activities tab licensed via Copilot + Compliance"],
+        gotchas:["Doesn't currently support administrative units — one-click policies apply tenant-wide","Classic DSPM + DSPM for AI remain alongside the new unified experience until retirement","Posture insights require Audit + classifier services enabled"],
+        tags:["DSPM","Posture","AI Security","Copilot"]
+      },
+      children:[
+        { id:"dspm-discover", name:"Discover", color:"var(--c-dspm)",
+          info:{ desc:"Visibility surface: what data exists, where, and who's touching it." },
+          children:[
+            { id:"dspm-disc-act", name:"Activity\nExplorer", color:"var(--c-dspm)",
+              info:{ desc:"Cross-workload activity timeline.",
+                features:["Label apply/change/remove","DLP rule match","SIT detection","Endpoint copy/upload","AI prompt/response (DSPM for AI tab)"],
+                tags:["Activity","Timeline"] } },
+            { id:"dspm-disc-ai", name:"AI Apps & Agents", color:"var(--c-dspm)",
+              info:{ desc:"Dashboard of AI apps used across the org and how they're protected.",
+                features:["Top 20 most recently used agents with sensitive-data touch points","Microsoft 365 Copilot, Copilot Studio agents, Security Copilot","Third-party AI app discovery via MCAS","Note: Agent 365 has its own AI Observability page"],
+                tags:["Copilot","Agents","AI"] } },
+            { id:"dspm-disc-content", name:"Content\nExplorer", color:"var(--c-dspm)",
+              info:{ desc:"Inventory view of labeled and classified content.",
+                features:["Filter by label, SIT, classifier, location","Required role: Content Explorer List Viewer / Content Viewer","Per-item preview if Content Viewer role granted"],
+                tags:["Content Inventory"] } }
+          ]
+        },
+        { id:"dspm-protect", name:"Protect", color:"var(--c-dspm)",
+          info:{ desc:"One-click policies and recommendations to act on posture findings." },
+          children:[
+            { id:"dspm-prot-policies", name:"One-Click\nPolicies", color:"var(--c-dspm)",
+              info:{ desc:"Pre-built policies that wire MIP/DLP/IRM together for common scenarios.",
+                features:["'Detect sensitive info shared with AI via network' — SASE/SSE-integrated DLP","'Capture interactions for Copilot experiences' — collection policy","'Capture interactions for enterprise AI apps' — Entra-registered apps","Apply with default config, then tune"],
+                gotchas:["Apply tenant-wide — no scoping to admin units"],
+                tags:["One-click","Quickstart"] } },
+            { id:"dspm-prot-rec", name:"Recommendations", color:"var(--c-dspm)",
+              info:{ desc:"AI-generated suggestions based on posture findings.",
+                features:["Sensitive data overshared externally → recommend DLP policy","Unlabeled high-risk content → recommend auto-label policy","Unprotected AI app → recommend network DLP + collection policy","Recommendations carry direct 'Create policy' action"],
+                tags:["Recommendations","Posture"] } }
+          ]
+        },
+        { id:"dspm-invest", name:"Investigate", color:"var(--c-dspm)",
+          info:{ desc:"Posture-to-incident workflow via Data Security Investigation (DSI).",
+            features:[
+              "DSI: launch a deep-dive analysis directly from posture findings",
+              "Security Copilot agents triage and summarize",
+              "Cross-correlate with DLP alerts, IRM cases, eDiscovery custodian holds",
+              "Hand off to SOC via Defender XDR / Sentinel"
+            ],
+            plans:["Security Copilot SKU for agent capabilities"],
+            tags:["DSI","Investigation","Copilot"]
+          }
+        },
+        { id:"dspm-aispec", name:"DSPM for AI\n(Specific)", color:"var(--c-dspm)",
+          info:{ desc:"AI-app-specific posture and policy surface." },
+          children:[
+            { id:"dspm-ai-copilot", name:"M365 Copilot\nProtection", color:"var(--c-dspm)",
+              info:{ desc:"Visibility and policy for sensitive data accessed by Copilot.",
+                features:["Prompts and responses captured (collection policy)","Sensitivity-label respect: Copilot honors label rights at retrieval","Oversharing detection: surface SPO sites granting access too broadly","Data Lifecycle/eDiscovery applies to Copilot interactions"],
+                plans:["M365 Copilot + Audit Premium for full interaction capture"],
+                tags:["M365 Copilot","Prompt capture"] } },
+            { id:"dspm-ai-3p", name:"3rd-Party AI\nApp Coverage", color:"var(--c-dspm)",
+              info:{ desc:"Visibility into ChatGPT, Gemini, Claude, etc. via browser + network signals.",
+                features:["MDE Network Protection: AI app browsing detection","SASE/SSE integration: in-line DLP at network egress","Endpoint DLP browser-paste detection: clipboard → AI prompt","Risk score per AI app surfaced in posture"],
+                gotchas:["Network DLP requires SASE/SSE integration in DLP settings — manual add"],
+                tags:["3rd-party AI","SSE","SASE"] } },
+            { id:"dspm-ai-agents", name:"Agentic AI\n(Copilot Studio,\nEnterprise Agents)", color:"var(--c-dspm)",
+              info:{ desc:"Coverage for agents — non-human identities acting on data.",
+                features:["Entra-registered AI apps integrate via Purview SDK","Agent activity in Activity Explorer alongside human activity","Policy enforcement targets agent identities","Pairs with Entra workload identities + Conditional Access for agents"],
+                tags:["Agents","Copilot Studio","Workload Identity"] } }
+          ]
+        }
+      ]
+    },
+
+    /* ====================== Lifecycle & Records ====================== */
+    {
+      id:"life", name:"Data Lifecycle\n& Records", color:"var(--c-life)",
+      info:{
+        desc:"Retention, deletion, and records-management discipline. Retention labels control how long content lives; records labels add immutability and disposition review.",
+        features:[
+          "Retention policies (broad, location-based) vs. retention labels (item-level)",
+          "Records management: declare records, immutable retention, disposition review",
+          "Adaptive scopes — dynamic, query-driven targeting (vs. static)",
+          "Auto-apply retention labels via SITs, classifiers, KQL",
+          "Inactive mailbox retention for departed employees"
+        ],
+        plans:["E3 — basic retention policies","E5 / E5 Compliance — records management, adaptive scopes, auto-apply labels"],
+        tags:["Retention","Records","Lifecycle","Disposition"]
+      },
+      children:[
+        { id:"life-pol", name:"Retention\nPolicies", color:"var(--c-life)",
+          info:{ desc:"Location-scoped, applies to all content in the workload.",
+            features:["Locations: Exchange, SPO, OD, Teams, Yammer, M365 Groups","Action: retain only / retain and delete / delete only","Scope: static (specific users/sites) or adaptive (dynamic query)","Default: workload's default content lifecycle"],
+            tags:["Policy","Location-scoped"] }
+        },
+        { id:"life-label", name:"Retention\nLabels", color:"var(--c-life)",
+          info:{ desc:"Item-level retention — applied to individual files/emails.",
+            features:["Manual apply by users","Default labels via SPO library / Outlook folder","Auto-apply by SIT, KQL, classifier, or content type","Records-tier labels add immutability and dispo review"],
+            tags:["Item-level","Auto-apply"] }
+        },
+        { id:"life-rec", name:"Records\nManagement", color:"var(--c-life)",
+          info:{ desc:"Compliance-grade records discipline.",
+            features:["Records: locked from edit but visible/searchable","Regulatory records: even admins cannot remove","File Plan: hierarchical record taxonomy with retention authority + citation","Disposition review: 1–3 stage approval before deletion","Event-based retention: clock starts on configurable event (e.g., contract end)"],
+            plans:["E5 / E5 Compliance"],
+            tags:["Records","File Plan","Disposition"] }
+        },
+        { id:"life-adapt", name:"Adaptive\nScopes", color:"var(--c-life)",
+          info:{ desc:"Dynamic targeting based on Entra attributes or SPO properties.",
+            features:["No need to maintain static user/site lists","Examples: 'all users in Department=Finance', 'all SPO sites where SiteTemplate=Legal'","Query-based — re-evaluates on policy run","Massive operational win at scale"],
+            plans:["E5 / E5 Compliance"],
+            tags:["Adaptive","Dynamic","Scale"] }
+        },
+        { id:"life-inact", name:"Inactive\nMailboxes", color:"var(--c-life)",
+          info:{ desc:"Preserves mailbox after license removal — retention policy remains in force.",
+            features:["License removed → mailbox enters inactive state","Retention policy continues to govern content","Recoverable to a different user if needed","Discoverable in eDiscovery searches"],
+            tags:["Inactive","Departed users"] }
+        }
+      ]
+    },
+
+    /* ====================== eDiscovery & Audit ====================== */
+    {
+      id:"edisc", name:"eDiscovery\n& Audit", color:"var(--c-edisc)",
+      info:{
+        desc:"The evidence-collection and audit-trail backbone. eDiscovery supports legal and regulatory matters; Audit provides the tenant-wide activity log feeding most other Purview solutions.",
+        features:[
+          "eDiscovery (Standard) — search, hold, export across M365 mailboxes/sites",
+          "eDiscovery (Premium) — custodian management, analytics, predictive coding, review sets",
+          "Audit (Standard) — 90-day or 180-day retention",
+          "Audit (Premium) — 1-year (10-year add-on), high-bandwidth API, critical events"
+        ],
+        plans:["E3 — eDiscovery Standard + Audit Standard","E5 — eDiscovery Premium + Audit Premium"],
+        tags:["eDiscovery","Audit","Legal","Evidence"]
+      },
+      children:[
+        { id:"edisc-std", name:"eDiscovery\n(Standard)", color:"var(--c-edisc)",
+          info:{ desc:"Search-and-hold for legal/HR matters.",
+            features:["Case → custodian set → search query (KQL)","Legal hold on mailboxes, OD, SPO sites","Export to PST / file share","No analytics, no review tooling"],
+            plans:["E3"],
+            tags:["Standard","Hold","Export"] }
+        },
+        { id:"edisc-prem", name:"eDiscovery\n(Premium)", color:"var(--c-edisc)",
+          info:{ desc:"Full investigation workspace for complex matters.",
+            features:["Custodian portal: notify, attest, track holds","Predictive coding (ML-based relevance)","Near-duplicate detection, email threading","Review sets with annotations, redactions, tagging","Direct escalation target from IRM cases","Decrypts MIP-encrypted content for review (eDisc admin role required)"],
+            plans:["E5 / E5 Compliance"],
+            gotchas:["DKE content cannot be searched/decrypted in eDiscovery"],
+            tags:["Premium","Predictive Coding","Review"] }
+        },
+        { id:"audit-std", name:"Audit\n(Standard)", color:"var(--c-edisc)",
+          info:{ desc:"Tenant-wide unified audit log — backbone for compliance and SOC.",
+            features:["Retention: 90 days (E3) / 180 days (some)","Search via Compliance portal or Office 365 Management Activity API","Workloads: Exchange, SPO, Teams, Entra, Power BI, DLP, MIP, IRM"],
+            tags:["Audit log","UAL"] }
+        },
+        { id:"audit-prem", name:"Audit\n(Premium)", color:"var(--c-edisc)",
+          info:{ desc:"Long-term retention and high-fidelity events.",
+            features:["1-year retention (10-year add-on available)","Crucial events: MailItemsAccessed, Send, SearchQueryInitiatedExchange/SharePoint","High-bandwidth Activity API for SOC ingestion","Audit search UI + Get-AdminAuditLogEntry"],
+            plans:["E5 / E5 Compliance"],
+            gotchas:["MailItemsAccessed throttled when over 1000 events/hour per mailbox — design ingestion"],
+            tags:["Premium","Long retention","Forensics"] }
+        }
+      ]
+    },
+
+    /* ====================== Communication Compliance ====================== */
+    {
+      id:"comm", name:"Communication\nCompliance", color:"var(--c-comm)",
+      info:{
+        desc:"Detection and review of policy violations in communications — harassment, threats, sensitive info leakage, regulatory speech compliance. Pseudonymized like IRM.",
+        features:[
+          "Channels: Exchange, Teams, Yammer/Viva Engage, Bridges (3rd-party via connectors)",
+          "Detection: trainable classifiers (harassment, threat, profanity, customer complaints), SITs, custom keyword dictionaries",
+          "Review workflow: tag, escalate, notify user, attach to case",
+          "Privacy-first: pseudonymization toggle, scoped reviewer roles"
+        ],
+        plans:["E5 / E5 Compliance (or Communication Compliance add-on)"],
+        gotchas:["Teams DLP and CC overlap — design which is enforcement vs. review","Anonymization on by default; un-toggle requires legal review"],
+        tags:["Communication","Conduct","Pseudonymized"]
+      },
+      children:[
+        { id:"comm-pol", name:"Policy\nTemplates", color:"var(--c-comm)",
+          info:{ desc:"Pre-built policies for common conduct patterns.",
+            features:["Inappropriate text (harassment, threat, profanity)","Inappropriate images (adult, racy)","Sensitive info (PII/PCI in chat)","Conflict of interest (specific user-pair monitoring)","Regulatory compliance (financial advisors)"],
+            tags:["Templates"] }
+        },
+        { id:"comm-class", name:"Classifiers", color:"var(--c-comm)",
+          info:{ desc:"Trainable classifiers tuned for conduct detection.",
+            features:["Harassment, threat, profanity, discrimination, customer complaints","Adult/racy image classifier","Custom classifiers for org-specific policy language","English + regional languages"],
+            tags:["Classifier","Conduct"] }
+        },
+        { id:"comm-review", name:"Review\nWorkflow", color:"var(--c-comm)",
+          info:{ desc:"Reviewer experience for triaging matches.",
+            features:["Reviewer queue with severity, history, context","Actions: resolve, escalate, notify user, remove message (Teams), tag as violation","Auto-escalate to advanced reviewer based on match volume","Integration: send match as IRM signal"],
+            tags:["Review","Escalation"] }
+        }
+      ]
+    },
+
+    /* ====================== Information Barriers ====================== */
+    {
+      id:"ib", name:"Information\nBarriers", color:"var(--c-ib)",
+      info:{
+        desc:"Enforced segmentation between user groups — they cannot communicate or share via M365. Originated in financial-services regulatory needs (research vs. trading); now used for M&A, legal walls, internal investigations.",
+        features:[
+          "Block/allow IB policies between segments",
+          "Enforcement: Teams (chat, meeting), Exchange (email), SharePoint/OD (share), Lookup",
+          "Segments defined by Entra attribute (Department, etc.)",
+          "Dynamic membership — moves users between segments automatically"
+        ],
+        plans:["M365 E5 / E5 Compliance / Insider Risk add-on"],
+        gotchas:["Activation is tenant-wide and disruptive — pilot in a test tenant","IB and Conditional Access interact — model both together","Removing IB segments leaves orphaned references; plan decommission"],
+        tags:["IB","Ethical Wall","Segmentation"]
+      },
+      children:[
+        { id:"ib-seg", name:"Segments", color:"var(--c-ib)",
+          info:{ desc:"Logical user groupings defined by Entra attribute.",
+            features:["Segment definition: filter on Department, Country, custom attribute","Dynamic membership via attribute changes","Multi-segment users supported"],
+            tags:["Segment","Attribute"] }
+        },
+        { id:"ib-pol", name:"Policies", color:"var(--c-ib)",
+          info:{ desc:"Block or allow communication between segments.",
+            features:["Two policy types: Block (default-allow + named blocks) or Allow (default-block + named allows)","Bidirectional or unidirectional","Common pattern: Research blocked from Trading; bidirectional Block"],
+            tags:["Block","Allow","Bidirectional"] }
+        },
+        { id:"ib-enforce", name:"Enforcement\nSurfaces", color:"var(--c-ib)",
+          info:{ desc:"Where IB policies are honored.",
+            features:["Teams: blocks chat invite, meeting invite, file share in chat","Exchange: blocks email send","SharePoint/OneDrive: blocks share","People search lookup hidden","OneDrive guest sharing"],
+            tags:["Teams","Exchange","SPO"] }
+        }
+      ]
+    },
+
+    /* ====================== Data Map & Catalog ====================== */
+    {
+      id:"map", name:"Data Map\n& Catalog", color:"var(--c-map)",
+      info:{
+        desc:"Multicloud data discovery and governance — formerly Azure Purview / Purview Data Governance. Maps assets across Azure, AWS, GCP, on-prem SQL, Snowflake, etc. Provides catalog, lineage, and classification at the schema level.",
+        features:[
+          "Scan: source systems via connectors; classifications applied at column level",
+          "Map: technical metadata graph of all data assets",
+          "Catalog: business-friendly search + business glossary",
+          "Lineage: visualize data movement through ETL/pipelines",
+          "Integration: sensitivity labels propagate from MIP for schematized assets"
+        ],
+        plans:["Microsoft Purview Pay-as-you-go (Azure subscription)","Or Purview Account (legacy SKU)"],
+        gotchas:["Distinct from M365 Purview compliance — separate licensing model","Connector coverage varies — check supported sources before scoping","Classification confidence in heterogeneous data takes tuning"],
+        tags:["Data Map","Catalog","Multicloud","Lineage"]
+      },
+      children:[
+        { id:"map-scan", name:"Scanning\n& Sources", color:"var(--c-map)",
+          info:{ desc:"What can be discovered.",
+            features:["Azure: SQL DB, Synapse, Data Lake, Cosmos DB, Storage, Power BI","AWS: S3, RDS, Redshift","GCP: BigQuery (preview)","On-prem: SQL Server, Oracle, Teradata, SAP","SaaS: Snowflake, Salesforce, Databricks","Fabric: native integration"],
+            tags:["Connector","Scan"] }
+        },
+        { id:"map-class", name:"Classification", color:"var(--c-map)",
+          info:{ desc:"Apply SITs and labels to data assets.",
+            features:["System classifications: 200+ SITs at schema level","Custom classifications via regex + bloom filter","Sensitivity labels propagate from MIP","Classification rules can scope by source or asset type"],
+            tags:["Classification","Schema-level"] }
+        },
+        { id:"map-cat", name:"Catalog &\nGlossary", color:"var(--c-map)",
+          info:{ desc:"Business-friendly discovery layer.",
+            features:["Business glossary: terms, definitions, stewards","Asset annotation: descriptions, classifications, contacts","Search across assets + lineage","Asset endorsement (certified, deprecated)"],
+            tags:["Glossary","Search"] }
+        },
+        { id:"map-lin", name:"Lineage", color:"var(--c-map)",
+          info:{ desc:"Track data movement through pipelines and transformations.",
+            features:["Auto-lineage: ADF, Synapse, Fabric pipelines","Manual lineage: REST API for custom ETL","Column-level lineage where supported","Visualization: end-to-end flow with transformation nodes"],
+            tags:["Lineage","ETL"] }
+        }
+      ]
+    },
+
+    /* ====================== Priva ====================== */
+    {
+      id:"priva", name:"Priva (Privacy)", color:"var(--c-priva)",
+      info:{
+        desc:"Privacy-risk management and DSR (Data Subject Request) automation. Detects privacy risks like oversharing, data hoarding, transfer violations; automates GDPR/CCPA subject requests.",
+        features:[
+          "Privacy Risk Management: data minimization, transfer, overexposure templates",
+          "Subject Rights Requests: automated discovery, redaction, fulfillment",
+          "Subject Request collaboration with reviewers, approval workflow",
+          "Privacy assessments + privacy posture scoring"
+        ],
+        plans:["Priva Privacy Risk Management — Priva license (standalone or E5 Compliance bundle)","Priva Subject Rights Requests — per-SRR usage license"],
+        gotchas:["Priva is licensed separately from core Purview compliance — confirm SKU","SRR cost model is per-request — automation discipline matters","Overlaps with eDiscovery for content collection; coordinate workflows"],
+        tags:["Privacy","GDPR","CCPA","DSR"]
+      },
+      children:[
+        { id:"priva-prm", name:"Privacy Risk\nManagement", color:"var(--c-priva)",
+          info:{ desc:"Detects and remediates privacy risks at scale.",
+            features:["Data minimization: detect aged personal data","Data transfer: cross-border flow detection","Data overexposure: oversharing with too-broad audiences","User-facing notifications + admin remediation"],
+            tags:["PRM","Minimization"] }
+        },
+        { id:"priva-srr", name:"Subject Rights\nRequests", color:"var(--c-priva)",
+          info:{ desc:"Automate GDPR Article 15 / CCPA right-to-know fulfillment.",
+            features:["Auto-discover personal content across M365 for a data subject","ML-assisted redaction of unrelated personal data","Reviewer/approver workflow","Export package generation for delivery to subject"],
+            tags:["SRR","DSR","GDPR Art 15"] }
+        },
+        { id:"priva-assess", name:"Privacy\nAssessments", color:"var(--c-priva)",
+          info:{ desc:"Templated assessments aligned to GDPR, CCPA, HIPAA privacy rules.",
+            features:["Maturity scoring per regulatory framework","Improvement actions linked to Microsoft Compliance Manager","Audit-ready evidence collection","Stakeholder questionnaires"],
+            tags:["Assessment","Compliance Manager"] }
+        }
+      ]
+    },
+
+    /* ====================== Shared services ====================== */
+    {
+      id:"shared", name:"Shared\nServices", color:"var(--c-shared)",
+      info:{
+        desc:"Cross-cutting platform services every Purview solution consumes.",
+        features:[
+          "Compliance Manager — control framework scoring",
+          "RBAC role groups — solution-specific permissions",
+          "Audit log — ingestion backbone (under Audit branch)",
+          "Trust Center — service-level compliance attestations",
+          "Compliance portal / unified admin experience"
+        ],
+        tags:["Platform","Cross-cutting"]
+      },
+      children:[
+        { id:"sh-cm", name:"Compliance\nManager", color:"var(--c-shared)",
+          info:{ desc:"Framework-driven posture scoring across 350+ regulatory frameworks.",
+            features:["Pre-built assessments: ISO 27001, NIST CSF/800-53, GDPR, HIPAA, PCI DSS","Improvement actions mapped to Purview/Entra/Defender controls","Microsoft-managed actions (automatic) + customer-managed actions","Compliance Score: aggregate trend over time"],
+            tags:["Compliance Manager","Framework","Score"] }
+        },
+        { id:"sh-rbac", name:"RBAC &\nRole Groups", color:"var(--c-shared)",
+          info:{ desc:"Compliance portal role groups govern solution access.",
+            features:["Compliance Administrator (broad)","Information Protection Admin / Analyst / Investigator / Reader","Insider Risk Management roles (Admin/Analyst/Investigator/Viewer)","eDiscovery Manager / Administrator","Data Investigator (cross-solution)"],
+            gotchas:["Global Admin doesn't automatically include IRM Investigator — must be explicit"],
+            tags:["RBAC","Roles"] }
+        },
+        { id:"sh-trust", name:"Trust\nCenter", color:"var(--c-shared)",
+          info:{ desc:"Service-level compliance attestations.",
+            features:["ISO/IEC 27001, 27018, 27701","SOC 1/2/3","FedRAMP High","HIPAA BAA","CSA STAR","Audit reports downloadable from Service Trust Portal"],
+            tags:["Attestation","Audit"] }
+        }
+      ]
+    }
+  ]
+};
+
+/* =========================================================================
+   LAYOUT
+   Radial layout: root in center, branches in a wide arc; subtrees fan outward.
+   ========================================================================= */
+
+const SVG_NS = "http://www.w3.org/2000/svg";
+const tree = document.getElementById("tree");
+const canvas = document.getElementById("canvas");
+
+let viewBox = { x: 0, y: 0, w: 2400, h: 1600 };
+let allNodes = [];  // flat list, with positions, parent refs
+
+// Track expansion state by node id
+const expanded = new Set(["root"]);
+
+function flatten(node, parent = null, depth = 0){
+  node._parent = parent;
+  node._depth = depth;
+  node._children = node.children || [];
+  allNodes.push(node);
+  node._children.forEach(c => flatten(c, node, depth + 1));
+}
+flatten(D);
+
+/* Layout algorithm:
+   - depth 0: center
+   - depth 1 branches: arranged in an arc around center, evenly spaced
+   - depth 2+: each subtree gets an angular slice; nodes positioned along
+     a radial axis at increasing radius
+*/
+function layout(){
+  const cx = viewBox.w/2, cy = viewBox.h/2;
+  D._x = cx; D._y = cy;
+  const branches = D._children;
+  const totalSlice = Math.PI * 1.7;  // arc span
+  const startAngle = -Math.PI/2 - totalSlice/2;
+  const perSlice = totalSlice / branches.length;
+  const r1 = 380;  // radius for branch nodes
+
+  branches.forEach((b, i) => {
+    const ang = startAngle + perSlice * (i + 0.5);
+    b._angle = ang;
+    b._sliceStart = startAngle + perSlice * i;
+    b._sliceEnd = startAngle + perSlice * (i + 1);
+    b._x = cx + Math.cos(ang) * r1;
+    b._y = cy + Math.sin(ang) * r1;
+    if (expanded.has(b.id) && b._children.length){
+      layoutSubtree(b, r1 + 220, b._sliceStart, b._sliceEnd, cx, cy);
+    }
+  });
+}
+function layoutSubtree(parent, radius, sliceStart, sliceEnd, cx, cy){
+  const visibleChildren = parent._children;
+  if (!visibleChildren.length) return;
+  const perSlice = (sliceEnd - sliceStart) / visibleChildren.length;
+  visibleChildren.forEach((c, i) => {
+    const a = sliceStart + perSlice * (i + 0.5);
+    c._angle = a;
+    c._sliceStart = sliceStart + perSlice * i;
+    c._sliceEnd = sliceStart + perSlice * (i + 1);
+    c._x = cx + Math.cos(a) * radius;
+    c._y = cy + Math.sin(a) * radius;
+    if (expanded.has(c.id) && c._children.length){
+      layoutSubtree(c, radius + 240, c._sliceStart, c._sliceEnd, cx, cy);
+    }
+  });
+}
+
+/* =========================================================================
+   RENDER
+   ========================================================================= */
+function clear(){ while (tree.firstChild) tree.removeChild(tree.firstChild); }
+
+function renderEdge(parent, child){
+  // Cubic Bezier from parent to child for organic flow
+  const path = document.createElementNS(SVG_NS, "path");
+  const x1 = parent._x, y1 = parent._y, x2 = child._x, y2 = child._y;
+  const dx = x2 - x1, dy = y2 - y1;
+  const cx1 = x1 + dx * 0.55, cy1 = y1 + dy * 0.05;
+  const cx2 = x1 + dx * 0.45, cy2 = y2 - dy * 0.05;
+  path.setAttribute("d", `M${x1} ${y1} C ${cx1} ${cy1}, ${cx2} ${cy2}, ${x2} ${y2}`);
+  path.setAttribute("class", "edge");
+  path.setAttribute("stroke", child.color);
+  path.setAttribute("stroke-width", Math.max(1.0, 2.6 - child._depth * 0.5));
+  path.setAttribute("opacity", 0.55);
+  path.dataset.from = parent.id;
+  path.dataset.to = child.id;
+  tree.appendChild(path);
+}
+
+function renderNode(node){
+  const g = document.createElementNS(SVG_NS, "g");
+  g.setAttribute("class", "node");
+  g.dataset.id = node.id;
+  g.setAttribute("transform", `translate(${node._x},${node._y})`);
+
+  const isRoot = node.id === "root";
+  const isBranch = node._depth === 1;
+  const isLeaf = !node._children.length;
+  const hasChildren = node._children.length > 0;
+  const isExpanded = expanded.has(node.id);
+
+  let w, h, fontSize;
+  if (isRoot){ w = 180; h = 90; fontSize = 22; }
+  else if (isBranch){ w = 168; h = 60; fontSize = 14; }
+  else if (node._depth === 2){ w = 132; h = 48; fontSize = 12; }
+  else { w = 116; h = 40; fontSize = 11; }
+
+  // Color
+  const c = node.color || "var(--ink-soft)";
+
+  // Pill background
+  const rect = document.createElementNS(SVG_NS, "rect");
+  rect.setAttribute("class","pill");
+  rect.setAttribute("x", -w/2);
+  rect.setAttribute("y", -h/2);
+  rect.setAttribute("width", w);
+  rect.setAttribute("height", h);
+  rect.setAttribute("rx", h/2);
+  if (isRoot){
+    rect.setAttribute("fill", "url(#rootGrad)");
+    rect.setAttribute("stroke", "rgba(255,255,255,.6)");
+    rect.setAttribute("stroke-width", "1.5");
+  } else {
+    rect.setAttribute("fill", `color-mix(in srgb, ${c} 14%, #0e0a1a)`);
+    rect.setAttribute("stroke", c);
+    rect.setAttribute("stroke-width", isBranch ? 1.4 : 1);
+    rect.setAttribute("style", `color:${c}`);
+  }
+  g.appendChild(rect);
+
+  // Indicator dot for expandable nodes
+  if (hasChildren && !isRoot){
+    const dot = document.createElementNS(SVG_NS, "circle");
+    dot.setAttribute("cx", w/2 - 11);
+    dot.setAttribute("cy", 0);
+    dot.setAttribute("r", 3.5);
+    dot.setAttribute("fill", isExpanded ? c : "transparent");
+    dot.setAttribute("stroke", c);
+    dot.setAttribute("stroke-width", 1.2);
+    g.appendChild(dot);
+  }
+
+  // Text (multi-line on \n)
+  const lines = node.name.split("\n");
+  const lineH = fontSize * 1.15;
+  const totalH = lineH * lines.length;
+  const startY = -totalH/2 + lineH * 0.78;
+  lines.forEach((ln, i) => {
+    const t = document.createElementNS(SVG_NS, "text");
+    t.setAttribute("x", 0);
+    t.setAttribute("y", startY + i * lineH);
+    t.setAttribute("text-anchor","middle");
+    t.setAttribute("font-size", fontSize);
+    t.setAttribute("font-weight", isRoot ? 600 : (isBranch ? 600 : 500));
+    t.setAttribute("font-family", isRoot ? "Fraunces, serif" : "Inter Tight, sans-serif");
+    t.setAttribute("fill", isRoot ? "#0a0710" : "#f3eef9");
+    t.textContent = ln;
+    g.appendChild(t);
+  });
+
+  g.addEventListener("click", (e) => {
+    e.stopPropagation();
+    handleNodeClick(node);
+  });
+
+  tree.appendChild(g);
+}
+
+function renderAll(){
+  clear();
+  // defs for gradient on root
+  const defs = document.createElementNS(SVG_NS, "defs");
+  defs.innerHTML = `
+    <radialGradient id="rootGrad" cx="35%" cy="30%" r="80%">
+      <stop offset="0%" stop-color="#f5e6ff"/>
+      <stop offset="40%" stop-color="#d8b4fe"/>
+      <stop offset="100%" stop-color="#a855f7"/>
+    </radialGradient>
+  `;
+  tree.appendChild(defs);
+
+  // Render edges first (below)
+  function walk(n){
+    if (n._children && expanded.has(n.id)){
+      n._children.forEach(c => {
+        renderEdge(n, c);
+        walk(c);
+      });
+    }
+  }
+  walk(D);
+
+  // Render nodes
+  function walkNodes(n){
+    renderNode(n);
+    if (n._children && expanded.has(n.id)){
+      n._children.forEach(walkNodes);
+    }
+  }
+  walkNodes(D);
+}
+
+/* =========================================================================
+   INTERACTION
+   ========================================================================= */
+let selectedId = null;
+
+function handleNodeClick(node){
+  // Root: just open panel
+  if (node.id === "root"){
+    openPanel(node);
+    return;
+  }
+  // If has children: toggle expansion
+  if (node._children.length){
+    if (expanded.has(node.id)){
+      // Collapse this and descendants
+      collapseDescendants(node);
+    } else {
+      expanded.add(node.id);
+    }
+    layout();
+    renderAll();
+    applyHighlight();
+  }
+  // Always open panel for the clicked node
+  selectedId = node.id;
+  openPanel(node);
+  applyHighlight();
+}
+
+function collapseDescendants(node){
+  expanded.delete(node.id);
+  node._children.forEach(c => {
+    if (expanded.has(c.id)) collapseDescendants(c);
+  });
+}
+
+function expandAll(){
+  allNodes.forEach(n => { if (n._children.length) expanded.add(n.id); });
+  layout(); renderAll(); applyHighlight();
+}
+function collapseAll(){
+  expanded.clear();
+  expanded.add("root");
+  layout(); renderAll(); applyHighlight();
+}
+
+/* =========================================================================
+   PANEL
+   ========================================================================= */
+const panel = document.getElementById("panel");
+const panelCrumb = document.getElementById("panel-crumb");
+const panelTitle = document.getElementById("panel-title");
+const panelTagline = document.getElementById("panel-tagline");
+const panelBody = document.getElementById("panel-body");
+
+function getCrumb(node){
+  const trail = [];
+  let n = node;
+  while (n){ trail.unshift(n.name.replace(/\n/g," ")); n = n._parent; }
+  return trail;
+}
+
+function openPanel(node){
+  const trail = getCrumb(node);
+  panelCrumb.innerHTML = trail.slice(0, -1).map(t => `<span>${escapeHtml(t)}</span>`).join(`<span class="sep">›</span>`);
+  panelTitle.textContent = node.name.replace(/\n/g," ");
+  // Title color matches branch
+  panelTitle.style.color = node.color || "var(--ink)";
+  const info = node.info || {};
+  panelTagline.textContent = info.desc || "";
+
+  let html = "";
+  if (info.features && info.features.length){
+    html += `<div class="panel-section"><h4>Key capabilities</h4><ul>${info.features.map(f => `<li>${escapeHtml(f)}</li>`).join("")}</ul></div>`;
+  }
+  if (info.plans && info.plans.length){
+    html += `<div class="panel-section"><h4>Licensing</h4>${info.plans.map(p => `<span class="tag lic">${escapeHtml(p)}</span>`).join("")}</div>`;
+  }
+  if (info.gotchas && info.gotchas.length){
+    html += `<div class="panel-section"><h4>Gotchas</h4><ul>${info.gotchas.map(g => `<li>${escapeHtml(g)}</li>`).join("")}</ul></div>`;
+  }
+  if (info.tags && info.tags.length){
+    html += `<div class="panel-section"><h4>Tags</h4>${info.tags.map(t => `<span class="tag">${escapeHtml(t)}</span>`).join("")}</div>`;
+  }
+  if (node._children.length){
+    html += `<div class="panel-section"><h4>Sub-areas</h4>${node._children.map(c => `<span class="tag" style="cursor:pointer;color:${c.color || 'var(--c-mip)'};border-color:${c.color || 'var(--c-mip)'};background:color-mix(in srgb, ${c.color || 'var(--c-mip)'} 12%, transparent)" data-jump="${c.id}">${escapeHtml(c.name.replace(/\n/g," "))}</span>`).join("")}</div>`;
+  }
+  panelBody.innerHTML = html;
+  // Wire up jump tags
+  panelBody.querySelectorAll("[data-jump]").forEach(el => {
+    el.addEventListener("click", () => {
+      const target = allNodes.find(n => n.id === el.dataset.jump);
+      if (target){
+        // expand ancestors
+        let cur = target;
+        while (cur._parent){ expanded.add(cur._parent.id); cur = cur._parent; }
+        layout(); renderAll();
+        selectedId = target.id;
+        openPanel(target);
+        applyHighlight();
+        focusOn(target);
+      }
+    });
+  });
+
+  panel.classList.add("open");
+}
+
+function escapeHtml(s){
+  return String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+}
+
+document.getElementById("close-panel").addEventListener("click", () => {
+  panel.classList.remove("open");
+  selectedId = null;
+  applyHighlight();
+});
+
+/* =========================================================================
+   SEARCH
+   ========================================================================= */
+const search = document.getElementById("search");
+let searchTerm = "";
+
+search.addEventListener("input", e => {
+  searchTerm = e.target.value.trim().toLowerCase();
+  if (searchTerm){
+    // expand all ancestors of any match
+    allNodes.forEach(n => {
+      const hay = (n.name + " " + (n.info?.desc || "") + " " + (n.info?.features || []).join(" ") + " " + (n.info?.tags || []).join(" ")).toLowerCase();
+      if (hay.includes(searchTerm)){
+        let cur = n;
+        while (cur._parent){ expanded.add(cur._parent.id); cur = cur._parent; }
+      }
+    });
+    layout(); renderAll();
+  }
+  applyHighlight();
+});
+
+function applyHighlight(){
+  const nodeEls = tree.querySelectorAll(".node");
+  const edgeEls = tree.querySelectorAll(".edge");
+  if (!searchTerm && !selectedId){
+    nodeEls.forEach(el => el.classList.remove("dim","match","selected"));
+    edgeEls.forEach(el => el.classList.remove("dim"));
+    return;
+  }
+  const matchSet = new Set();
+  if (searchTerm){
+    allNodes.forEach(n => {
+      const hay = (n.name + " " + (n.info?.desc || "") + " " + (n.info?.features || []).join(" ") + " " + (n.info?.tags || []).join(" ")).toLowerCase();
+      if (hay.includes(searchTerm)){
+        matchSet.add(n.id);
+        let cur = n._parent;
+        while (cur){ matchSet.add(cur.id); cur = cur._parent; }
+      }
+    });
+  }
+  nodeEls.forEach(el => {
+    const id = el.dataset.id;
+    el.classList.remove("dim","match","selected");
+    if (searchTerm){
+      if (matchSet.has(id)){
+        const node = allNodes.find(n => n.id === id);
+        const hay = (node.name + " " + (node.info?.desc||"") + " " + (node.info?.features||[]).join(" ") + " " + (node.info?.tags||[]).join(" ")).toLowerCase();
+        if (hay.includes(searchTerm)) el.classList.add("match");
+      } else {
+        el.classList.add("dim");
+      }
+    }
+    if (id === selectedId) el.classList.add("selected");
+  });
+  edgeEls.forEach(el => {
+    if (!searchTerm){ el.classList.remove("dim"); return; }
+    if (matchSet.has(el.dataset.from) && matchSet.has(el.dataset.to)){
+      el.classList.remove("dim");
+    } else {
+      el.classList.add("dim");
+    }
+  });
+}
+
+/* / shortcut for search */
+window.addEventListener("keydown", e => {
+  if (e.key === "/" && document.activeElement !== search){
+    e.preventDefault();
+    search.focus();
+    search.select();
+  } else if (e.key === "Escape"){
+    if (document.activeElement === search){ search.blur(); search.value=""; searchTerm=""; applyHighlight(); }
+    else { panel.classList.remove("open"); selectedId = null; applyHighlight(); }
+  }
+});
+
+/* =========================================================================
+   PAN / ZOOM
+   ========================================================================= */
+function updateViewBox(){
+  tree.setAttribute("viewBox", `${viewBox.x} ${viewBox.y} ${viewBox.w} ${viewBox.h}`);
+}
+function fitView(){
+  // Compute bounds of visible nodes
+  let minX=Infinity, minY=Infinity, maxX=-Infinity, maxY=-Infinity;
+  function walk(n){
+    minX = Math.min(minX, n._x - 100);
+    minY = Math.min(minY, n._y - 60);
+    maxX = Math.max(maxX, n._x + 100);
+    maxY = Math.max(maxY, n._y + 60);
+    if (expanded.has(n.id)) n._children.forEach(walk);
+  }
+  walk(D);
+  const padX = 80, padY = 80;
+  const w = maxX - minX + padX*2;
+  const h = maxY - minY + padY*2;
+  // Keep aspect ratio of viewport
+  const vw = window.innerWidth;
+  const vh = window.innerHeight;
+  const targetRatio = vw / vh;
+  const curRatio = w / h;
+  let finalW = w, finalH = h;
+  if (curRatio > targetRatio){
+    finalH = w / targetRatio;
+  } else {
+    finalW = h * targetRatio;
+  }
+  viewBox.x = (minX + maxX)/2 - finalW/2;
+  viewBox.y = (minY + maxY)/2 - finalH/2;
+  viewBox.w = finalW;
+  viewBox.h = finalH;
+  updateViewBox();
+}
+function focusOn(node){
+  const targetW = 1500, targetH = 1000;
+  const vw = window.innerWidth, vh = window.innerHeight;
+  const ratio = vw/vh;
+  let w = targetW, h = targetH;
+  if (w/h > ratio) h = w/ratio; else w = h*ratio;
+  viewBox.x = node._x - w/2;
+  viewBox.y = node._y - h/2;
+  viewBox.w = w; viewBox.h = h;
+  updateViewBox();
+}
+
+document.getElementById("zoom-in").addEventListener("click", () => {
+  zoom(0.8);
+});
+document.getElementById("zoom-out").addEventListener("click", () => {
+  zoom(1.25);
+});
+document.getElementById("zoom-fit").addEventListener("click", fitView);
+function zoom(factor){
+  const cx = viewBox.x + viewBox.w/2;
+  const cy = viewBox.y + viewBox.h/2;
+  viewBox.w *= factor;
+  viewBox.h *= factor;
+  viewBox.x = cx - viewBox.w/2;
+  viewBox.y = cy - viewBox.h/2;
+  updateViewBox();
+}
+
+// Mouse wheel zoom (cursor-anchored)
+canvas.addEventListener("wheel", e => {
+  e.preventDefault();
+  const rect = canvas.getBoundingClientRect();
+  const mx = e.clientX - rect.left;
+  const my = e.clientY - rect.top;
+  // Map screen to viewBox coords
+  const vx = viewBox.x + (mx / rect.width) * viewBox.w;
+  const vy = viewBox.y + (my / rect.height) * viewBox.h;
+  const factor = e.deltaY > 0 ? 1.12 : 0.89;
+  const newW = viewBox.w * factor;
+  const newH = viewBox.h * factor;
+  // Keep cursor over the same world point
+  viewBox.x = vx - (mx / rect.width) * newW;
+  viewBox.y = vy - (my / rect.height) * newH;
+  viewBox.w = newW; viewBox.h = newH;
+  updateViewBox();
+},{passive:false});
+
+// Drag to pan
+let dragging = false, dragStart = null;
+canvas.addEventListener("mousedown", e => {
+  if (e.target.closest(".node")) return;
+  dragging = true; canvas.classList.add("grabbing");
+  dragStart = { x: e.clientX, y: e.clientY, vbX: viewBox.x, vbY: viewBox.y };
+});
+window.addEventListener("mousemove", e => {
+  if (!dragging) return;
+  const rect = canvas.getBoundingClientRect();
+  const scaleX = viewBox.w / rect.width;
+  const scaleY = viewBox.h / rect.height;
+  viewBox.x = dragStart.vbX - (e.clientX - dragStart.x) * scaleX;
+  viewBox.y = dragStart.vbY - (e.clientY - dragStart.y) * scaleY;
+  updateViewBox();
+});
+window.addEventListener("mouseup", () => {
+  dragging = false; canvas.classList.remove("grabbing");
+});
+
+// Touch
+let touchDrag = null, touchPinch = null;
+canvas.addEventListener("touchstart", e => {
+  if (e.touches.length === 1){
+    touchDrag = { x: e.touches[0].clientX, y: e.touches[0].clientY, vbX: viewBox.x, vbY: viewBox.y };
+  } else if (e.touches.length === 2){
+    const dx = e.touches[0].clientX - e.touches[1].clientX;
+    const dy = e.touches[0].clientY - e.touches[1].clientY;
+    touchPinch = { dist: Math.hypot(dx, dy), vbW: viewBox.w, vbH: viewBox.h };
+  }
+},{passive:true});
+canvas.addEventListener("touchmove", e => {
+  if (e.touches.length === 1 && touchDrag){
+    const rect = canvas.getBoundingClientRect();
+    viewBox.x = touchDrag.vbX - (e.touches[0].clientX - touchDrag.x) * (viewBox.w/rect.width);
+    viewBox.y = touchDrag.vbY - (e.touches[0].clientY - touchDrag.y) * (viewBox.h/rect.height);
+    updateViewBox();
+  } else if (e.touches.length === 2 && touchPinch){
+    const dx = e.touches[0].clientX - e.touches[1].clientX;
+    const dy = e.touches[0].clientY - e.touches[1].clientY;
+    const newDist = Math.hypot(dx, dy);
+    const factor = touchPinch.dist / newDist;
+    const cx = viewBox.x + viewBox.w/2, cy = viewBox.y + viewBox.h/2;
+    viewBox.w = touchPinch.vbW * factor;
+    viewBox.h = touchPinch.vbH * factor;
+    viewBox.x = cx - viewBox.w/2;
+    viewBox.y = cy - viewBox.h/2;
+    updateViewBox();
+  }
+},{passive:true});
+canvas.addEventListener("touchend", () => { touchDrag = null; touchPinch = null; },{passive:true});
+
+window.addEventListener("resize", () => { /* viewBox handles scaling */ });
+
+document.getElementById("btn-expand").addEventListener("click", () => { expandAll(); fitView(); });
+document.getElementById("btn-collapse").addEventListener("click", () => { collapseAll(); fitView(); });
+
+// Initial state: expand top-level branches
+D._children.forEach(c => expanded.add(c.id));
+// Also pre-expand MIP and IRM since those are the user's focus
+expanded.add("mip"); expanded.add("irm");
+// Pre-expand a couple sub-areas to show depth at first glance
+expanded.add("mip-labels"); expanded.add("irm-pol");
+
+layout();
+renderAll();
+fitView();
+
+// Fade out hint after a few seconds
+setTimeout(() => document.getElementById("hint").classList.add("fade"), 5500);
+
+// Click anywhere on empty canvas closes panel
+canvas.addEventListener("click", e => {
+  if (!e.target.closest(".node")){
+    // don't close on drag
+  }
+});
+
+</script>
+
+
+<protonpass-root-24ed data-protonpass-role="root" data-protonpass-theme="light"><template shadowrootmode="closed"></template></protonpass-root-24ed></body></html>
